@@ -378,6 +378,7 @@
       }
       .badge-sirens { display: none; }
       .badge--best { background: var(--red-soft); color: var(--red); }
+      .badge--special { background: var(--honey-soft); color: var(--honey-deep); }
       .badge--hot { background: var(--orange-soft); color: var(--orange); }
       .badge--stock { background: var(--green-soft); color: var(--green); }
       .badge--archive { background: var(--gray-soft); color: var(--ink-2); }
@@ -516,7 +517,7 @@
           </div>
           <p class="tagline">꿀딜만 골라 꿀통에 담아와요. <b>인터넷 최저가보다 확실히 쌀 때만</b> 올려요!</p>
           <div class="hero-bottom">
-            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">30개</b> · 역대급 <b id="stat-best">17개</b></span>
+            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">31개</b> · 역대급 <b id="stat-best">18개</b></span>
           </div>
           <div class="hero-cta">
             <p class="hero-cta-ment">방에 들어와야 <b>실시간 핫딜</b>을 바로 보고 놓치지 않아요!</p>
@@ -536,12 +537,13 @@
 
         <div class="controls">
           <div class="grade-chips" id="grade-chips" role="group" aria-label="등급 필터">
-            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">30</span></button>
-            <button type="button" class="chip" data-filter="resale" aria-pressed="false">리셀 가능 가격 💸💰🔥 <span class="chip-count">0</span></button>
-            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">역대급 🚨🚨🚨🚨 <span class="chip-count">17</span></button>
-            <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">핫딜 🚨🚨 <span class="chip-count">10</span></button>
-            <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">쟁여템 🚨 <span class="chip-count">1</span></button>
-            <button type="button" class="chip" data-filter="coupon" aria-pressed="false">쿠폰딜 🎁 <span class="chip-count">0</span></button>
+            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">31</span></button>
+            <button type="button" class="chip" data-filter="resale" aria-pressed="false">💸 리셀 가능 가격 <span class="chip-count">0</span></button>
+            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">18</span></button>
+            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">0</span></button>
+            <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">10</span></button>
+            <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">💡 쟁여템 <span class="chip-count">1</span></button>
+            <button type="button" class="chip" data-filter="coupon" aria-pressed="false">🎁 쿠폰딜 <span class="chip-count">0</span></button>
             <button type="button" class="chip" data-filter="past" aria-pressed="false">과거딜 <span class="chip-count">0</span></button>
           </div>
           <div class="controls-row">
@@ -565,7 +567,7 @@
         <div class="resale-banner">
           <strong id="resale-title">리셀 가능 가격 💸💰🔥</strong>
           <span class="resale-status">아직 해당 딜 없음</span>
-          <span class="resale-criteria">당근·중고나라 미개봉 시세보다 20% 이상 또는 1만원 이상 저렴한 딜이 나오면 여기에 모아둘게요</span>
+          <span class="resale-criteria">당근·중고나라 미개봉 시세 대비 20% 이상 또는 1만원 이상 차익 가능한 딜이 나오면 여기에 모아둘게요</span>
         </div>
       </section>
 
@@ -573,11 +575,12 @@
         <div class="guide">
           <h2 id="guide-title">🚨 등급 안내</h2>
           <ul>
-            <li><b>리셀 가능 가격 💸💰🔥</b> — 당근·중고나라 미개봉 시세보다 20% 이상 또는 1만원 이상 저렴</li>
-            <li><b>역대급 🚨🚨🚨🚨</b> — 역대최저가보다 싸거나, 인터넷 최저가보다 30% 이상 저렴</li>
-            <li><b>핫딜 🚨🚨</b> — 인터넷 최저가보다 12~30% 저렴 · 폴센트 역대급최저가 배지가 있으면 할인율 12% 미만이어도 핫딜로 올려요 (개인 쿠폰가·과거 더 싼 기록 확인은 유지)</li>
-            <li><b>쟁여템 🚨</b> — 생필품·식품이 평소보다 8~12% 싸서 미리 사둘 만한 가격 (단위가격 근거가 있을 때만)</li>
-            <li><b>쿠폰딜 🎁</b> — 쿠폰·카드 할인 등 조건부 혜택 (조건은 글에 표시해요)</li>
+            <li><b>💸 리셀 가능 가격</b> — 당근 시세 대비 20% 이상 또는 1만원 이상 차익 가능 (기존 유지)</li>
+            <li><b>🚨 역대급</b> — 인터넷 최저가보다 30% 이상 저렴 (역대최저가보다 싸면 포함)</li>
+            <li><b>🔥 특가</b> — 인터넷 최저가보다 15~30% 미만 저렴</li>
+            <li><b>✅ 핫딜</b> — 인터넷 최저가보다 10~15% 미만 저렴 · 쿠팡 폴센트 역대급최저가 배지가 있으면 10% 미만이어도 핫딜로 올려요 (개인 쿠폰가·과거 더 싼 기록 확인은 유지)</li>
+            <li><b>💡 쟁여템</b> — 인터넷 최저가보다 3~10% 미만 저렴 (단위가격 근거 / 수요 높은 추천딜 포함)</li>
+            <li><b>🎁 쿠폰딜</b> — 쿠폰·카드 할인 등 조건부 혜택 (조건은 글에 표시해요)</li>
             <li><b>과거딜</b> — 게시 후 한 달(30일)이 지나면 기본 목록에서 숨고, 과거딜을 눌렀을 때만 보여요</li>
             <li><b>알림을 켜두세요 🔔</b> — 하루 4~5개만 엄선해서 올리고, 70~90% 할인급 진짜 역대급이 뜨면 개수 상관없이 바로 올려요</li>
           </ul>
@@ -646,7 +649,8 @@
         { name: "코멧 천연펄프 키친타올 200매 4롤 2개", grade: "쟁여템", sirens: "🚨", price: "6,980원", date: "12/15", posted: "2026-12-15", discount: 13, compare: "낱개 구매 대비 약 13% 저렴", url: "https://link.coupang.com/a/jujj1dWoPk", img: "25", icon: "🧻" }
       ];
 
-      var BADGE_CLASS = { "역대급": "badge--best", "핫딜": "badge--hot", "쟁여템": "badge--stock" };
+      var BADGE_CLASS = { "역대급": "badge--best", "특가": "badge--special", "핫딜": "badge--hot", "쟁여템": "badge--stock" };
+      var GRADE_ICON = { "역대급": "🚨", "특가": "🔥", "핫딜": "✅", "쟁여템": "💡" };
       // img/icon: 상품 사진 파일 번호와 이미지 로드 실패 시 보여줄 카테고리 아이콘
 
       var grid = document.getElementById("deal-grid");
@@ -662,7 +666,7 @@
 
       function cardHTML(deal, rank) {
         var badge = deal.grade
-          ? '<span class="badge ' + BADGE_CLASS[deal.grade] + '">' + deal.grade + ' <span class="badge-sirens">' + deal.sirens + "</span></span>"
+          ? '<span class="badge ' + (BADGE_CLASS[deal.grade] || "badge--archive") + '">' + deal.grade + ' <span class="badge-sirens">' + (deal.sirens || GRADE_ICON[deal.grade] || "") + "</span></span>"
           : '<span class="badge badge--archive">등급 미기록</span>';
         var compare = deal.compare
           ? '<p class="card-compare" title="' + deal.compare + '">' + deal.compare.replace(/(약 \d+% 저렴|역대최저[^·]*경신)/g, '<span class="hl">$1</span>') + "</p>"
@@ -732,6 +736,7 @@
           "all": current.length,
           "resale": 0,
           "역대급": countGrade("역대급"),
+          "특가": countGrade("특가"),
           "핫딜": countGrade("핫딜"),
           "쟁여템": countGrade("쟁여템"),
           "coupon": 0,
@@ -774,7 +779,9 @@
         });
         grid.innerHTML = visible.map(function (item) { return cardHTML(item.deal, item.rank); }).join("");
         noResult.textContent = activeFilter === "resale"
-          ? "아직 리셀 가능 가격 딜이 없어요. 당근·중고나라 미개봉 시세보다 20% 이상 또는 1만원 이상 저렴한 딜이 나오면 여기에 모아둘게요."
+          ? "아직 리셀 가능 가격 딜이 없어요. 당근·중고나라 미개봉 시세 대비 20% 이상 또는 1만원 이상 차익 가능한 딜이 나오면 여기에 모아둘게요."
+          : activeFilter === "특가"
+          ? "아직 특가 등급 딜이 없어요. 인터넷 최저가보다 15~30% 미만 저렴한 딜이 나오면 여기에 모아둘게요."
           : activeFilter === "coupon"
           ? "아직 쿠폰딜이 없어요. 쿠폰·카드 할인 조건부 딜이 나오면 여기에 모아둘게요."
           : activeFilter === "past"
