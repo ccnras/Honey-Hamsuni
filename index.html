@@ -496,7 +496,7 @@
           </div>
           <p class="tagline">꿀딜만 골라 꿀통에 담아와요. <b>인터넷 최저가보다 확실히 쌀 때만</b> 올려요!</p>
           <div class="hero-bottom">
-            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">37개</b> · 역대급 <b id="stat-best">21개</b></span>
+            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">40개</b> · 역대급 <b id="stat-best">23개</b></span>
           </div>
           <div class="hero-cta">
             <p class="hero-cta-title">꿀통햄순이 핫딜방 입장하기</p>
@@ -522,10 +522,10 @@
 
         <div class="controls">
           <div class="grade-chips" id="grade-chips" role="group" aria-label="등급 필터">
-            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">37</span></button>
+            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">40</span></button>
             <button type="button" class="chip" data-filter="resale" aria-pressed="false">💸 리셀 가능 가격 <span class="chip-count">0</span></button>
-            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">21</span></button>
-            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">3</span></button>
+            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">23</span></button>
+            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">4</span></button>
             <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">10</span></button>
             <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">💡 쟁여템 <span class="chip-count">1</span></button>
             <button type="button" class="chip" data-filter="coupon" aria-pressed="false">🎁 쿠폰딜 <span class="chip-count">0</span></button>
@@ -586,6 +586,9 @@
       // 정렬 토글로 할인율순으로 바꿀 수 있다. 리셀 가능 가격 섹션은 목록 아래에 있다.
       // posted(게시일)로부터 30일이 지난 딜은 기본 목록에서 숨고 '과거딜'에서만 보인다.
       var DEALS = [
+        { name: "롯데웰푸드 빈츠, 204g, 1개", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "3,290원", date: "12/19", posted: "2026-12-19", seq: 10, discount: 33.1, compare: "11번가 동일 용량 4,920원(배송비 별도) 대비 33.1% 저렴 · 정상가 4,880원", url: "https://link.coupang.com/a/jBQfMtuphc", img: "40", icon: "🍪" },
+        { name: "도리토스 나쵸치즈맛 과자, 172g, 6개", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "9,280원", date: "12/19", posted: "2026-12-19", seq: 9, discount: 69.5, compare: "SSG.COM 동일 구성 30,438원 무료배송 대비 69.5% 저렴 · 개당 1,547원 · 정상가 13,440원", url: "https://link.coupang.com/a/jBNM2hTexw", img: "39", icon: "🍿" },
+        { name: "나랑드사이다 제로 그린애플, 245ml, 30개", grade: "특가", sirens: "🔥🔥🔥", price: "10,580원", date: "12/19", posted: "2026-12-19", seq: 8, discount: 20.6, compare: "11번가 동일 구성 10,330원+배송비 3,000원=13,330원보다 20.6% 저렴 · 캔당 353원 · 정상가 12,450원", url: "https://link.coupang.com/a/jBMCY82s9I", img: "38", icon: "🥤" },
         { name: "G7 블랙 커피, 2g, 100개입, 1개", grade: "특가", sirens: "🔥🔥🔥", price: "14,850원", date: "12/19", posted: "2026-12-19", seq: 7, discount: 15.2, compare: "평소 17,520원보다 15.2% 저렴 · 스틱 1개당 149원 · 정상가 28,900원", url: "https://link.coupang.com/a/jAaXZzOeOq", img: "37", icon: "☕" },
         { name: "매일두유 99.9 서리태, 190ml, 24개", grade: "특가", sirens: "🔥🔥🔥", price: "13,990원", date: "12/19", posted: "2026-12-19", seq: 6, discount: 21.8, compare: "마켓컬리 동일 구성 17,900원보다 21.8% 저렴 · 팩당 583원 · 정상가 17,900원", url: "https://link.coupang.com/a/jBAX0ET1To", img: "36", icon: "🥛" },
         { name: "센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "11,360원", date: "12/19", posted: "2026-12-19", seq: 5, discount: 51.1, compare: "G마켓 동일 구성 최저 23,250원(배송비 3,000원 별도)보다 51.1% 저렴 · 개당 2,272원 · 정상가 25,900원", url: "https://link.coupang.com/a/jBAWIj8Cvk", img: "35", icon: "🦷" },
@@ -622,7 +625,7 @@
         { name: "완전두유 검은콩 17곡 190ml 60개", grade: "핫딜", sirens: "🚨🚨", price: "18,800원", date: "12/14", posted: "2026-12-14", discount: null, compare: null, url: "https://link.coupang.com/a/jsEr7bSd7A", img: "22", icon: "🥛" },
         { name: "아리얼 클렌징티슈 15매 10개", grade: null, sirens: "", price: "6,490원", date: "12/14", posted: "2026-12-14", discount: null, compare: null, url: "https://link.coupang.com/a/jtfINwRBVk", img: "23", icon: "🧻" },
         { name: "쏘피한결 슈퍼롱 20개입 3개", grade: null, sirens: "", price: "11,900원", date: "12/14", posted: "2026-12-14", discount: null, compare: null, url: "https://link.coupang.com/a/jthDju9l1g", img: "24", icon: "🧻" },
-        { name: "코멧 천연펄프 키친타올 200매 4롤 2개", grade: "쟁여템", sirens: "🚨", price: "6,980원", date: "12/15", posted: "2026-12-15", discount: 13, compare: "낱개 구매 대비 약 13% 저렴", url: "https://link.coupang.com/a/jujj1dWoPk", img: "25", icon: "🧻" }
+        { name: "코멧 천연펄프 키친타올 200매 4롤 2개", grade: "쟁여템", sirens: "🚨", price: "6,980원", date: "12/15", posted: "2026-12-15", discount: 13, compare: "낱개 구매 대비 약 13% 저렴", url: "https://link.coupang.com/a/jujj1dWoPk", img: "25", icon: "🧻" },
       ];
 
       var BADGE_CLASS = { "역대급": "badge--best", "특가": "badge--special", "핫딜": "badge--hot", "쟁여템": "badge--stock" };

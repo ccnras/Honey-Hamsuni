@@ -1,5 +1,47 @@
 [
   {
+    "name": "롯데웰푸드 빈츠, 204g, 1개",
+    "grade": "역대급",
+    "sirens": "🚨🚨🚨🚨",
+    "price": "3,290원",
+    "date": "12/19",
+    "posted": "2026-12-19",
+    "seq": 10,
+    "discount": 33.1,
+    "compare": "11번가 동일 용량 4,920원(배송비 별도) 대비 33.1% 저렴 · 정상가 4,880원",
+    "url": "https://link.coupang.com/a/jBQfMtuphc",
+    "img": "40",
+    "icon": "🍪"
+  },
+  {
+    "name": "도리토스 나쵸치즈맛 과자, 172g, 6개",
+    "grade": "역대급",
+    "sirens": "🚨🚨🚨🚨",
+    "price": "9,280원",
+    "date": "12/19",
+    "posted": "2026-12-19",
+    "seq": 9,
+    "discount": 69.5,
+    "compare": "SSG.COM 동일 구성 30,438원 무료배송 대비 69.5% 저렴 · 개당 1,547원 · 정상가 13,440원",
+    "url": "https://link.coupang.com/a/jBNM2hTexw",
+    "img": "39",
+    "icon": "🍿"
+  },
+  {
+    "name": "나랑드사이다 제로 그린애플, 245ml, 30개",
+    "grade": "특가",
+    "sirens": "🔥🔥🔥",
+    "price": "10,580원",
+    "date": "12/19",
+    "posted": "2026-12-19",
+    "seq": 8,
+    "discount": 20.6,
+    "compare": "11번가 동일 구성 10,330원+배송비 3,000원=13,330원보다 20.6% 저렴 · 캔당 353원 · 정상가 12,450원",
+    "url": "https://link.coupang.com/a/jBMCY82s9I",
+    "img": "38",
+    "icon": "🥤"
+  },
+  {
     "name": "G7 블랙 커피, 2g, 100개입, 1개",
     "grade": "특가",
     "sirens": "🔥🔥🔥",
