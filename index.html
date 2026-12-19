@@ -517,7 +517,7 @@
           </div>
           <p class="tagline">꿀딜만 골라 꿀통에 담아와요. <b>인터넷 최저가보다 확실히 쌀 때만</b> 올려요!</p>
           <div class="hero-bottom">
-            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">31개</b> · 역대급 <b id="stat-best">18개</b></span>
+            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">37개</b> · 역대급 <b id="stat-best">21개</b></span>
           </div>
           <div class="hero-cta">
             <p class="hero-cta-ment">방에 들어와야 <b>실시간 핫딜</b>을 바로 보고 놓치지 않아요!</p>
@@ -537,10 +537,10 @@
 
         <div class="controls">
           <div class="grade-chips" id="grade-chips" role="group" aria-label="등급 필터">
-            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">31</span></button>
+            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">37</span></button>
             <button type="button" class="chip" data-filter="resale" aria-pressed="false">💸 리셀 가능 가격 <span class="chip-count">0</span></button>
-            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">18</span></button>
-            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">0</span></button>
+            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">21</span></button>
+            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">3</span></button>
             <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">10</span></button>
             <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">💡 쟁여템 <span class="chip-count">1</span></button>
             <button type="button" class="chip" data-filter="coupon" aria-pressed="false">🎁 쿠폰딜 <span class="chip-count">0</span></button>
@@ -616,8 +616,14 @@
       // 정렬 토글로 할인율순으로 바꿀 수 있다. 리셀 가능 가격 섹션은 목록 아래에 있다.
       // posted(게시일)로부터 30일이 지난 딜은 기본 목록에서 숨고 '과거딜'에서만 보인다.
       var DEALS = [
+        { name: "G7 블랙 커피, 2g, 100개입, 1개", grade: "특가", sirens: "🔥🔥🔥", price: "14,850원", date: "12/19", posted: "2026-12-19", seq: 7, discount: 15.2, compare: "평소 17,520원보다 15.2% 저렴 · 스틱 1개당 149원 · 정상가 28,900원", url: "https://link.coupang.com/a/jAaXZzOeOq", img: "37", icon: "☕" },
+        { name: "매일두유 99.9 서리태, 190ml, 24개", grade: "특가", sirens: "🔥🔥🔥", price: "13,990원", date: "12/19", posted: "2026-12-19", seq: 6, discount: 21.8, compare: "마켓컬리 동일 구성 17,900원보다 21.8% 저렴 · 팩당 583원 · 정상가 17,900원", url: "https://link.coupang.com/a/jBAX0ET1To", img: "36", icon: "🥛" },
+        { name: "센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "11,360원", date: "12/19", posted: "2026-12-19", seq: 5, discount: 51.1, compare: "G마켓 동일 구성 최저 23,250원(배송비 3,000원 별도)보다 51.1% 저렴 · 개당 2,272원 · 정상가 25,900원", url: "https://link.coupang.com/a/jBAWIj8Cvk", img: "35", icon: "🦷" },
+        { name: "나이키 남성용 레볼루션 8 이지온 운동화 HQ2414-001", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "21,990원", date: "12/19", posted: "2026-12-19", seq: 4, discount: 42.3, compare: "쿠팡 동일 코드 다른 판매자 최저 38,090원보다 42.3% 저렴 · 과거 관측 최저 63,000원 경신 · 정상가 89,000원 · 250·260·270만 핫딜가", url: "https://link.coupang.com/a/jBykHrIzUy", img: "34", icon: "👟" },
+        { name: "HanilMedical 탄소열선 고급전기요 비숑 HL-203D(22), 그레이, L(135 x 180 cm)", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "22,860원", date: "12/19", posted: "2026-12-19", seq: 3, discount: 71, compare: "골드박스 6회 등장 중 와우 최저가 (직전 12/3 23,710원 → 22,860원) · 공개 기준가 26,900원보다 약 15% 저렴 · 정가 78,800원", url: "https://link.coupang.com/a/jBsFxwfQIe", img: "33", icon: "🛏️" },
         { name: "쿠팡 베이직 천연펄프 3겹 롤 화장지, 30m, 30개입", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "10,890원", date: "12/19", posted: "2026-12-19", seq: 2, discount: 42, compare: "타몰 최저 16,740원보다 35% 저렴 (5,850원 차이) · 1롤당 363원 · 정가 18,900원", url: "https://link.coupang.com/a/jAXcwNcFKS", img: "31", icon: "🧻" },
         { name: "디어날라 남성 겨울양말 두꺼운 기모 방한 FREE 블랙 5개", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "4,900원", date: "12/19", posted: "2026-12-19", discount: 80, compare: "폴센트 역대급최저가 · 쿠팡 혼합 5개 7,700원 대비 약 36% 저렴 · 켤레당 980원 · 정가 24,900원", url: "https://link.coupang.com/a/jAXjM7s8uy", img: "30", icon: "🧦" },
+        { name: "곰곰 조청 쌀엿, 1.2kg, 2개", grade: "특가", sirens: "🔥🔥🔥", price: "6,130원", date: "12/19", posted: "2026-12-19", discount: 25, compare: "평소 가격 8,160원보다 약 25% 저렴 (2,030원 차이) · 100g당 255원 · 정가 12,300원", url: "https://link.coupang.com/a/jAXplFE3vU", img: "32", icon: "🍯" },
         { name: "위더스 여성용 심플무드핏 니삭스 3켤레 세트", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "3,990원", date: "12/18", posted: "2026-12-18", seq: 1, discount: 33, compare: "과거 중앙값 5,990원보다 약 33% 저렴 (2,000원 차이) · 지금까지 최저가 · 켤레당 1,330원 · 정가 7,900원", url: "https://link.coupang.com/a/jAd1rja4K4", img: "29", icon: "🧦" },
         { name: "QCY 에일리버즈 프로 HT10 무선 이어폰", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "13,900원", date: "12/14", posted: "2026-12-14", discount: 63, compare: "다나와 최저 37,900원 대비 약 63% 저렴", url: "https://link.coupang.com/a/jsYCZTjpxk", img: "01", icon: "🎧" },
         { name: "레이저 데드라인 블랙핑크 콜라보 유선 마우스", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "29,990원", date: "12/16", posted: "2026-12-16", discount: 57, compare: "공식스토어 쿠폰가 69,900원 대비 약 57% 저렴 · 역대최저 경신", url: "https://link.coupang.com/a/jwhqeAh1Ou", img: "02", icon: "🖱️" },
