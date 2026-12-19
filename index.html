@@ -65,10 +65,7 @@
         font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
           "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
         line-height: 1.55;
-        padding-bottom: calc(58px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
-      }
-      @media (min-width: 721px) {
-        body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+        padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px));
       }
       a { color: inherit; }
       button, input { font: inherit; }
@@ -127,38 +124,41 @@
         margin-top: 9px;
       }
       .hero-cta { margin-top: 12px; }
-      .hero-cta-ment {
-        margin: 0 0 8px;
+      .hero-cta-title {
+        margin: 0 0 10px;
         text-align: center;
-        font-size: 13.5px;
-        font-weight: 700;
-        color: var(--ink-2);
+        font-size: 15px;
+        font-weight: 850;
+        color: var(--ink);
         word-break: keep-all;
       }
-      .hero-cta-ment b { color: var(--honey-deep); font-weight: 850; }
+      .cta-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+      .cta-btn {
+        display: flex; align-items: center; justify-content: center; gap: 7px;
+        min-height: 46px;
+        padding: 8px 12px;
+        border-radius: 11px;
+        font-weight: 800;
+        font-size: 15px;
+        text-decoration: none;
+        white-space: nowrap;
+        transition: transform .12s ease, filter .12s ease;
+      }
+      .cta-btn:hover { filter: brightness(.97); }
+      .cta-btn:active { transform: scale(.99); }
+      .cta-btn svg { flex: none; }
+      .cta-btn--kakao { background: #FEE500; color: #191600; }
+      .cta-btn--telegram { background: #229ED9; color: #ffffff; }
       .hero-stats {
         flex: 1; min-width: 0;
         font-size: 13.5px; font-weight: 750; color: var(--ink-2);
         word-break: keep-all;
       }
       .hero-stats b { color: var(--honey-deep); }
-      .kakao-btn {
-        display: flex; align-items: center; justify-content: center; gap: 7px;
-        background: var(--kakao);
-        color: var(--kakao-ink);
-        font-weight: 800;
-        font-size: 13.5px;
-        text-decoration: none;
-        border-radius: 11px;
-        padding: 8px 13px;
-        min-height: 42px;
-        white-space: nowrap;
-        transition: transform .12s ease, filter .12s ease;
-      }
-      .kakao-btn:hover { filter: brightness(.97); }
-      .kakao-btn:active { transform: scale(.99); }
-      .kakao-btn svg { flex: none; }
-      .hero .kakao-btn { display: flex; width: 100%; min-height: 46px; font-size: 15px; }
       @media (min-width: 721px) {
         header.hero { padding-top: 22px; }
         .hero-card { padding: 22px 26px; border-radius: 22px; }
@@ -167,9 +167,10 @@
         .hero h1 { font-size: 42px; white-space: nowrap; }
         .hero .tagline { font-size: 22px; margin-top: 10px; }
         .hero-stats { font-size: 15px; }
-        .hero-cta { margin-top: 14px; }
-        .hero-cta-ment { font-size: 15px; }
-        .kakao-btn { padding: 12px 24px; font-size: 15.5px; min-height: 50px; }
+        .hero-cta { margin-top: 16px; }
+        .hero-cta-title { font-size: 18px; margin-bottom: 12px; }
+        .cta-row { gap: 12px; }
+        .cta-btn { min-height: 52px; padding: 12px 24px; font-size: 16.5px; }
       }
 
       /* 섹션 공통 */
@@ -466,37 +467,15 @@
       .guide li { font-size: 13.5px; color: var(--ink-2); word-break: keep-all; }
       .guide li b { color: var(--ink); }
 
-      footer { margin: 24px 0 20px; }
-      .footer-card {
-        background: var(--brown);
-        color: #e9dcc3;
-        border-radius: 20px;
-        padding: 20px 18px;
-        text-align: center;
-      }
-      .footer-card .footer-title { font-size: 19px; font-weight: 800; color: #fff7e6; margin: 0 0 8px; word-break: keep-all; }
-      .footer-card p { margin: 0 auto 18px; font-size: 14.5px; max-width: 520px; word-break: keep-all; }
-      .footer-card .kakao-btn { max-width: 420px; margin: 0 auto; }
+      footer { margin: 24px 0 0; }
       .footer-notes {
-        margin-top: 18px;
+        margin: 0;
         font-size: 12.5px;
         color: var(--ink-3);
         text-align: center;
         line-height: 1.7;
         word-break: keep-all;
       }
-
-      /* 모바일 하단 고정 카톡 버튼 */
-      .bottom-bar {
-        position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
-        padding: 8px 12px calc(8px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
-        background: color-mix(in srgb, var(--bg) 86%, transparent);
-        backdrop-filter: blur(10px);
-        -webkit-backdrop-filter: blur(10px);
-        border-top: 1px solid var(--line);
-      }
-      .bottom-bar .kakao-btn { min-height: 42px; font-size: 14px; }
-      @media (min-width: 721px) { .bottom-bar { display: none; } }
 
       @media (prefers-reduced-motion: reduce) {
         * { transition: none !important; }
@@ -520,11 +499,17 @@
             <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">37개</b> · 역대급 <b id="stat-best">21개</b></span>
           </div>
           <div class="hero-cta">
-            <p class="hero-cta-ment">방에 들어와야 <b>실시간 핫딜</b>을 바로 보고 놓치지 않아요!</p>
-            <a class="kakao-btn" href="https://open.kakao.com/o/gAXwli1i" target="_blank" rel="noopener noreferrer">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.87 5.36 4.68 6.79-.16.6-.72 2.62-.83 3.03-.14.51.19.5.4.36.17-.11 2.72-1.86 3.19-2.19.82.13 1.68.2 2.56.2 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>
-              꿀통 햄순이 핫딜방 입장하기
-            </a>
+            <p class="hero-cta-title">꿀통햄순이 핫딜방 입장하기</p>
+            <div class="cta-row">
+              <a class="cta-btn cta-btn--kakao" href="https://open.kakao.com/o/gAXwli1i" target="_blank" rel="noopener noreferrer">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.87 5.36 4.68 6.79-.16.6-.72 2.62-.83 3.03-.14.51.19.5.4.36.17-.11 2.72-1.86 3.19-2.19.82.13 1.68.2 2.56.2 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>
+                카카오톡
+              </a>
+              <a class="cta-btn cta-btn--telegram" href="https://t.me/honey_hamsuni" target="_blank" rel="noopener noreferrer">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+                텔레그램
+              </a>
+            </div>
           </div>
         </div>
       </header>
@@ -588,27 +573,12 @@
       </section>
 
       <footer>
-        <div class="footer-card">
-          <p class="footer-title">실시간 핫딜은 오픈단톡방에서 먼저 만나요</p>
-          <p>인기 딜은 빠르게 품절되거나 가격이 올라갈 수 있어요. 알림을 켜두셔야 금방 품절되는 역대급 핫딜도 놓치지 않고 바로 잡으실 수 있어요.</p>
-          <a class="kakao-btn" href="https://open.kakao.com/o/gAXwli1i" target="_blank" rel="noopener noreferrer">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.87 5.36 4.68 6.79-.16.6-.72 2.62-.83 3.03-.14.51.19.5.4.36.17-.11 2.72-1.86 3.19-2.19.82.13 1.68.2 2.56.2 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>
-            꿀통 햄순이 핫딜방 입장하기
-          </a>
-        </div>
         <p class="footer-notes">
           쿠팡파트너스 활동으로 수수료를 지급받습니다.<br />
           아카이브의 가격은 게시 당시 공개 와우회원 기준가이며, 품절·가격 변동이 있을 수 있습니다.<br />
           2026년 12월 19일 기준 기록이에요.
         </p>
       </footer>
-    </div>
-
-    <div class="bottom-bar">
-      <a class="kakao-btn" href="https://open.kakao.com/o/gAXwli1i" target="_blank" rel="noopener noreferrer">
-        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.87 5.36 4.68 6.79-.16.6-.72 2.62-.83 3.03-.14.51.19.5.4.36.17-.11 2.72-1.86 3.19-2.19.82.13 1.68.2 2.56.2 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>
-        꿀통 햄순이 핫딜방 입장하기
-      </a>
     </div>
 
     <script>
