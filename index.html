@@ -1,1 +1,818 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>꿀통 햄순이 핫딜 아카이브</title><style>body{font-family:system-ui,sans-serif;margin:0;background:#fff8ec;color:#3b2a1a}main{max-width:720px;margin:auto;padding:24px}article{background:#fff;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 2px 10px #0001}a{color:#b45f06;word-break:break-all}</style></head><body><main># 🍯 꿀통 햄순이 핫딜 아카이브<p>쿠팡파트너스 활동으로 수수료를 지급받습니다</p><div id="list"></div></main><script>fetch('data.json').then(r=>r.json()).then(d=>{document.getElementById('list').innerHTML=d.map(x=>`<article><div>${x.date} · ${x.grade}</div>## ✅ ${x.name}<p>↳ ${x.price.toLocaleString()}원</p><p>⭐ ${x.basis}⭐</p><a href="${x.link}">${x.link}</a></article>`).join('')})</script></body></html>
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>꿀통 햄순이 핫딜 아카이브</title>
+    <meta name="description" content="꿀통 햄순이가 엄선한 역대급·핫딜 아카이브. 최신순으로 모아두고 할인율순으로도 볼 수 있어요." />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <style>
+      :root {
+        --bg: #f6f4ef;
+        --surface: #ffffff;
+        --surface-2: #fbf8f1;
+        --ink: #241a0e;
+        --ink-2: #5c4f3d;
+        --ink-3: #8a7c66;
+        --line: #e8e0d0;
+        --honey: #f59e0b;
+        --honey-deep: #b45309;
+        --honey-soft: #fef3c7;
+        --brown: #3b2a16;
+        --red: #dc2626;
+        --red-soft: #fef2f2;
+        --orange: #ea580c;
+        --orange-soft: #fff7ed;
+        --green: #15803d;
+        --green-soft: #f0fdf4;
+        --gray-soft: #f3f4f6;
+        --kakao: #fee500;
+        --kakao-ink: #191600;
+        --shadow: 0 1px 2px rgba(59, 42, 22, .05), 0 8px 24px -12px rgba(59, 42, 22, .18);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #171310;
+          --surface: #221c16;
+          --surface-2: #2a221a;
+          --ink: #f5ede0;
+          --ink-2: #cbbca4;
+          --ink-3: #9c8b72;
+          --line: #3a3026;
+          --honey: #fbbf24;
+          --honey-deep: #f59e0b;
+          --honey-soft: #3a2c10;
+          --brown: #100c08;
+          --red: #f87171;
+          --red-soft: #3a1717;
+          --orange: #fb923c;
+          --orange-soft: #38220f;
+          --green: #4ade80;
+          --green-soft: #14301d;
+          --gray-soft: #2e2a26;
+          --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px -12px rgba(0,0,0,.55);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+          "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+        line-height: 1.55;
+        padding-bottom: calc(58px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      @media (min-width: 721px) {
+        body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+      }
+      a { color: inherit; }
+      button, input { font: inherit; }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 12px; }
+      @media (min-width: 721px) { .wrap { padding: 0 24px; } }
+
+      /* 상단 대가성 고지 */
+      .disclosure {
+        background: var(--brown);
+        color: #f5e6c8;
+        text-align: center;
+        font-size: 11.5px;
+        font-weight: 600;
+        letter-spacing: .01em;
+        padding: 5px 16px;
+      }
+
+      /* 헤더: 작은 프로필 + 제목 + 카톡 버튼 한 행 */
+      header.hero { padding: 8px 0 0; }
+      .hero-card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        box-shadow: var(--shadow);
+        padding: 14px;
+      }
+      .hero-top { display: flex; align-items: center; gap: 13px; }
+      .hero-img {
+        width: 78px; height: 78px; flex: none;
+        border-radius: 20px;
+        object-fit: cover;
+        border: 1px solid var(--line);
+        background: #f7f3ec;
+      }
+      .hero-text { flex: 1; min-width: 0; }
+      .hero h1 {
+        margin: 0;
+        font-size: 27px;
+        line-height: 1.18;
+        font-weight: 900;
+        letter-spacing: -.03em;
+        word-break: keep-all;
+      }
+      .hero h1 .accent { color: var(--honey-deep); }
+      .hero .tagline {
+        margin: 8px 0 0;
+        color: var(--ink-2);
+        font-size: 18px;
+        line-height: 1.38;
+        font-weight: 650;
+        word-break: keep-all;
+      }
+      .hero .tagline b { color: var(--ink); font-weight: 850; }
+      .hero-bottom {
+        display: flex; align-items: center; gap: 10px;
+        margin-top: 9px;
+      }
+      .hero-cta { margin-top: 12px; }
+      .hero-cta-ment {
+        margin: 0 0 8px;
+        text-align: center;
+        font-size: 13.5px;
+        font-weight: 700;
+        color: var(--ink-2);
+        word-break: keep-all;
+      }
+      .hero-cta-ment b { color: var(--honey-deep); font-weight: 850; }
+      .hero-stats {
+        flex: 1; min-width: 0;
+        font-size: 13.5px; font-weight: 750; color: var(--ink-2);
+        word-break: keep-all;
+      }
+      .hero-stats b { color: var(--honey-deep); }
+      .kakao-btn {
+        display: flex; align-items: center; justify-content: center; gap: 7px;
+        background: var(--kakao);
+        color: var(--kakao-ink);
+        font-weight: 800;
+        font-size: 13.5px;
+        text-decoration: none;
+        border-radius: 11px;
+        padding: 8px 13px;
+        min-height: 42px;
+        white-space: nowrap;
+        transition: transform .12s ease, filter .12s ease;
+      }
+      .kakao-btn:hover { filter: brightness(.97); }
+      .kakao-btn:active { transform: scale(.99); }
+      .kakao-btn svg { flex: none; }
+      .hero .kakao-btn { display: flex; width: 100%; min-height: 46px; font-size: 15px; }
+      @media (min-width: 721px) {
+        header.hero { padding-top: 22px; }
+        .hero-card { padding: 22px 26px; border-radius: 22px; }
+        .hero-top { gap: 20px; }
+        .hero-img { width: 104px; height: 104px; border-radius: 26px; }
+        .hero h1 { font-size: 42px; white-space: nowrap; }
+        .hero .tagline { font-size: 22px; margin-top: 10px; }
+        .hero-stats { font-size: 15px; }
+        .hero-cta { margin-top: 14px; }
+        .hero-cta-ment { font-size: 15px; }
+        .kakao-btn { padding: 12px 24px; font-size: 15.5px; min-height: 50px; }
+      }
+
+      /* 섹션 공통 */
+      section { margin-top: 10px; }
+      .section-head {
+        display: flex; align-items: baseline; justify-content: space-between; gap: 10px;
+        margin-bottom: 6px;
+      }
+      .section-head h2 {
+        margin: 0;
+        font-size: 16.5px;
+        font-weight: 800;
+        letter-spacing: -.02em;
+        white-space: nowrap;
+      }
+      @media (min-width: 721px) {
+        section { margin-top: 16px; }
+        .section-head h2 { font-size: 20px; }
+      }
+
+      /* 리셀 가능 가격: 목록 아래 한 줄 배너 */
+      .resale-banner {
+        display: flex; align-items: center; gap: 7px;
+        border: 1.5px solid var(--honey);
+        background: linear-gradient(160deg, var(--honey-soft), var(--surface) 70%);
+        border-radius: 12px;
+        padding: 8px 11px;
+        font-size: 12.5px;
+        white-space: nowrap;
+        overflow: hidden;
+      }
+      .resale-banner strong { font-weight: 800; flex: none; }
+      .resale-banner .resale-status {
+        flex: none;
+        font-weight: 800;
+        color: var(--honey-deep);
+        background: var(--surface);
+        border: 1px solid var(--honey);
+        border-radius: 999px;
+        padding: 1px 8px;
+        font-size: 11.5px;
+      }
+      .resale-banner .resale-criteria {
+        display: none;
+        color: var(--ink-2);
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      @media (min-width: 721px) {
+        .resale-banner { font-size: 13.5px; padding: 10px 14px; }
+        .resale-banner .resale-criteria { display: inline; }
+      }
+
+      /* 검색·필터: 한 행 */
+      .controls {
+        display: flex; flex-direction: column; gap: 7px;
+        padding: 2px 0 7px;
+      }
+      /* 등급 칩: 항상 펼쳐져 있고 눌러서 필터 */
+      .grade-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+      .chip {
+        appearance: none;
+        border: 1.5px solid var(--line);
+        background: var(--surface);
+        color: var(--ink-2);
+        font-size: 12px; font-weight: 800;
+        border-radius: 999px;
+        padding: 4px 7px;
+        min-height: 30px;
+        flex: none;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: background .12s ease, color .12s ease, border-color .12s ease;
+      }
+      .chip .chip-count { font-weight: 700; opacity: .75; font-variant-numeric: tabular-nums; }
+      .chip:hover { border-color: var(--honey); }
+      .chip.active {
+        background: var(--brown);
+        border-color: var(--brown);
+        color: #ffd97a;
+      }
+      @media (prefers-color-scheme: dark) {
+        .chip.active { background: var(--honey); border-color: var(--honey); color: #241a0e; }
+      }
+      @media (min-width: 721px) {
+        .chip { font-size: 14px; padding: 8px 15px; min-height: 40px; }
+      }
+      /* 검색 + 정렬 토글 한 행 */
+      .controls-row { display: flex; gap: 7px; align-items: stretch; }
+      .sort-toggle {
+        display: flex; flex: none; gap: 2px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 11px;
+        padding: 3px;
+      }
+      .sort-btn {
+        appearance: none;
+        border: 0;
+        background: transparent;
+        color: var(--ink-2);
+        font-size: 12.5px; font-weight: 800;
+        border-radius: 8px;
+        padding: 0 9px;
+        min-height: 32px;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: background .12s ease, color .12s ease;
+      }
+      .sort-btn:hover { color: var(--ink); }
+      .sort-btn.active { background: var(--brown); color: #ffd97a; }
+      @media (prefers-color-scheme: dark) {
+        .sort-btn.active { background: var(--honey); color: #241a0e; }
+      }
+      @media (min-width: 721px) {
+        .sort-btn { font-size: 14px; padding: 0 14px; }
+      }
+      .search-box { position: relative; flex: 1; min-width: 0; }
+      .search-box svg {
+        position: absolute; left: 11px; top: 50%; transform: translateY(-50%);
+        color: var(--ink-3); pointer-events: none;
+      }
+      .search-box input {
+        width: 100%;
+        min-height: 40px;
+        border: 1px solid var(--line);
+        border-radius: 11px;
+        background: var(--surface);
+        color: var(--ink);
+        padding: 8px 12px 8px 36px;
+        font-size: 16px;
+        outline: none;
+      }
+      .search-box input:focus { border-color: var(--honey); box-shadow: 0 0 0 3px var(--honey-soft); }
+      .search-box input::placeholder { color: var(--ink-3); }
+      @media (min-width: 721px) {
+        .search-box { max-width: 420px; }
+      }
+
+      /* 딜 카드 */
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+      }
+      @media (min-width: 721px) {
+        .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+        .price-note { display: inline !important; }
+        .date-suffix { display: inline !important; }
+        .card { padding: 12px !important; gap: 12px !important; }
+        .card-thumb-wrap { width: 78px !important; }
+        .badge-sirens { display: inline !important; }
+        .card-name { font-size: 14.5px !important; }
+        .card-compare { display: block !important; }
+        .discount { font-size: 20px !important; }
+        .price { font-size: 17.5px !important; }
+        .deal-btn { min-height: 38px !important; font-size: 13.5px !important; padding: 6px 13px !important; }
+      }
+      @media (min-width: 1024px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        box-shadow: var(--shadow);
+        padding: 8px;
+        display: flex;
+        gap: 8px;
+        min-width: 0;
+        text-decoration: none;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .card:focus-visible { outline: 2px solid var(--honey); outline-offset: 2px; }
+      .card-thumb-wrap {
+        position: relative;
+        width: 48px; min-height: 48px; align-self: stretch; flex: none;
+        border-radius: 10px;
+        overflow: hidden;
+        background: var(--honey-soft);
+        display: flex; align-items: center; justify-content: center;
+        font-size: 30px;
+      }
+      .card-thumb {
+        position: absolute; inset: 0;
+        width: 100%; height: 100%;
+        object-fit: cover;
+        background: #fff;
+      }
+      .rank {
+        position: absolute; left: 4px; top: 4px; z-index: 1;
+        background: rgba(36, 26, 14, .72);
+        color: #ffd97a;
+        font-size: 10px; font-weight: 800;
+        border-radius: 6px; padding: 1px 5px;
+        font-variant-numeric: tabular-nums;
+      }
+      .card-body {
+        flex: 1; min-width: 0;
+        display: flex; flex-direction: column; gap: 3px;
+      }
+      .card-top { display: flex; align-items: center; gap: 6px; }
+      .badge {
+        font-size: 10px; font-weight: 800;
+        border-radius: 999px; padding: 2px 6px;
+        white-space: nowrap;
+      }
+      .badge-sirens { display: none; }
+      .badge--best { background: var(--red-soft); color: var(--red); }
+      .badge--hot { background: var(--orange-soft); color: var(--orange); }
+      .badge--stock { background: var(--green-soft); color: var(--green); }
+      .badge--archive { background: var(--gray-soft); color: var(--ink-2); }
+      .card-date { margin-left: auto; flex: none; font-size: 10.5px; color: var(--ink-3); font-weight: 600; white-space: nowrap; }
+      .badge { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+      .date-suffix { display: none; }
+      .card-name {
+        margin: 0;
+        font-size: 13px;
+        font-weight: 700;
+        line-height: 1.32;
+        letter-spacing: -.01em;
+        word-break: keep-all;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        min-height: 2.64em;
+      }
+      /* 비교 근거는 넓은 화면에서만 카드에 표시하고, 모바일에서는 할인율로 압축 */
+      .card-compare {
+        display: none;
+        margin: 0; font-size: 11.5px; line-height: 1.4; color: var(--ink-2);
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      }
+      .card-compare--none { color: var(--ink-3); }
+      .card-compare .hl { color: var(--red); font-weight: 800; }
+      .card-price-row {
+        margin-top: auto;
+        display: flex; align-items: center; gap: 4px; flex-wrap: wrap;
+        padding-top: 2px;
+      }
+      .discount {
+        font-size: 14.5px; font-weight: 900; color: var(--red);
+        letter-spacing: -.02em; line-height: 1;
+        font-variant-numeric: tabular-nums;
+      }
+      .price { font-size: 12.5px; font-weight: 850; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+      .price-note { display: none; font-size: 11px; color: var(--ink-3); font-weight: 600; }
+      .deal-btn {
+        margin-left: auto;
+        display: flex; align-items: center; justify-content: center; gap: 3px;
+        background: var(--brown);
+        color: #ffd97a;
+        text-decoration: none;
+        font-weight: 800;
+        font-size: 12px;
+        border-radius: 999px;
+        padding: 4px 7px;
+        min-height: 30px;
+        flex: none;
+        white-space: nowrap;
+        transition: filter .12s ease, transform .12s ease;
+      }
+      .card:hover .deal-btn { filter: brightness(1.25); }
+      .card:active .deal-btn { transform: scale(.99); }
+      @media (prefers-color-scheme: dark) {
+        .deal-btn { background: var(--honey); color: #241a0e; }
+        .card:hover .deal-btn { filter: brightness(1.08); }
+      }
+      .no-result {
+        display: none;
+        text-align: center;
+        color: var(--ink-2);
+        background: var(--surface);
+        border: 1px dashed var(--line);
+        border-radius: 14px;
+        padding: 24px 16px;
+        font-size: 14px;
+      }
+      .no-result.show { display: block; }
+      .result-count { font-size: 11.5px; color: var(--ink-3); font-weight: 600; margin: 0; white-space: nowrap; }
+
+      /* 등급 안내 */
+      .guide {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        box-shadow: var(--shadow);
+        padding: 16px;
+      }
+      .guide h2 { margin: 0 0 10px; font-size: 17px; font-weight: 800; letter-spacing: -.02em; }
+      .guide ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+      @media (min-width: 721px) { .guide ul { grid-template-columns: 1fr 1fr; gap: 14px 28px; } }
+      .guide li { font-size: 13.5px; color: var(--ink-2); word-break: keep-all; }
+      .guide li b { color: var(--ink); }
+
+      footer { margin: 24px 0 20px; }
+      .footer-card {
+        background: var(--brown);
+        color: #e9dcc3;
+        border-radius: 20px;
+        padding: 20px 18px;
+        text-align: center;
+      }
+      .footer-card .footer-title { font-size: 19px; font-weight: 800; color: #fff7e6; margin: 0 0 8px; word-break: keep-all; }
+      .footer-card p { margin: 0 auto 18px; font-size: 14.5px; max-width: 520px; word-break: keep-all; }
+      .footer-card .kakao-btn { max-width: 420px; margin: 0 auto; }
+      .footer-notes {
+        margin-top: 18px;
+        font-size: 12.5px;
+        color: var(--ink-3);
+        text-align: center;
+        line-height: 1.7;
+        word-break: keep-all;
+      }
+
+      /* 모바일 하단 고정 카톡 버튼 */
+      .bottom-bar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+        padding: 8px 12px calc(8px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        background: color-mix(in srgb, var(--bg) 86%, transparent);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-top: 1px solid var(--line);
+      }
+      .bottom-bar .kakao-btn { min-height: 42px; font-size: 14px; }
+      @media (min-width: 721px) { .bottom-bar { display: none; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        * { transition: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="disclosure">쿠팡파트너스 활동으로 수수료를 지급받습니다</div>
+
+    <div class="wrap">
+      <header class="hero">
+        <div class="hero-card">
+          <div class="hero-top">
+            <img class="hero-img" src="assets/hamsuni.webp" alt="꿀통과 꿀 디퍼를 든 꿀통 햄순이 햄스터 일러스트" width="208" height="208" />
+            <div class="hero-text">
+              <h1><span class="accent">꿀통 햄순이</span><br />핫딜 아카이브</h1>
+            </div>
+          </div>
+          <p class="tagline">꿀딜만 골라 꿀통에 담아와요. <b>인터넷 최저가보다 확실히 쌀 때만</b> 올려요!</p>
+          <div class="hero-bottom">
+            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">30개</b> · 역대급 <b id="stat-best">17개</b></span>
+          </div>
+          <div class="hero-cta">
+            <p class="hero-cta-ment">방에 들어와야 <b>실시간 핫딜</b>을 바로 보고 놓치지 않아요!</p>
+            <a class="kakao-btn" href="https://open.kakao.com/o/gAXwli1i" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.87 5.36 4.68 6.79-.16.6-.72 2.62-.83 3.03-.14.51.19.5.4.36.17-.11 2.72-1.86 3.19-2.19.82.13 1.68.2 2.56.2 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>
+              꿀통 햄순이 핫딜방 입장하기
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <section aria-labelledby="archive-title">
+        <div class="section-head">
+          <h2 id="archive-title">역대급·핫딜 아카이브</h2>
+          <p class="result-count" id="result-count" aria-live="polite"></p>
+        </div>
+
+        <div class="controls">
+          <div class="grade-chips" id="grade-chips" role="group" aria-label="등급 필터">
+            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">30</span></button>
+            <button type="button" class="chip" data-filter="resale" aria-pressed="false">리셀 가능 가격 💸💰🔥 <span class="chip-count">0</span></button>
+            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">역대급 🚨🚨🚨🚨 <span class="chip-count">17</span></button>
+            <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">핫딜 🚨🚨 <span class="chip-count">10</span></button>
+            <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">쟁여템 🚨 <span class="chip-count">1</span></button>
+            <button type="button" class="chip" data-filter="coupon" aria-pressed="false">쿠폰딜 🎁 <span class="chip-count">0</span></button>
+            <button type="button" class="chip" data-filter="past" aria-pressed="false">과거딜 <span class="chip-count">0</span></button>
+          </div>
+          <div class="controls-row">
+            <div class="search-box">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+              <input id="search" type="search" placeholder="상품명 검색" aria-label="상품명으로 검색하기" autocomplete="off" />
+            </div>
+            <div class="sort-toggle" id="sort-toggle" role="group" aria-label="정렬 방식">
+              <button type="button" class="sort-btn active" data-sort="newest" aria-pressed="true">최신순</button>
+              <button type="button" class="sort-btn" data-sort="discount" aria-pressed="false">할인율순</button>
+            </div>
+          </div>
+        </div>
+        <div class="grid" id="deal-grid"></div>
+        <div class="no-result" id="no-result">
+          찾는 딜이 없어요. 다른 상품명으로 검색해 보세요.
+        </div>
+      </section>
+
+      <section aria-labelledby="resale-title">
+        <div class="resale-banner">
+          <strong id="resale-title">리셀 가능 가격 💸💰🔥</strong>
+          <span class="resale-status">아직 해당 딜 없음</span>
+          <span class="resale-criteria">당근·중고나라 미개봉 시세보다 20% 이상 또는 1만원 이상 저렴한 딜이 나오면 여기에 모아둘게요</span>
+        </div>
+      </section>
+
+      <section aria-labelledby="guide-title">
+        <div class="guide">
+          <h2 id="guide-title">🚨 등급 안내</h2>
+          <ul>
+            <li><b>리셀 가능 가격 💸💰🔥</b> — 당근·중고나라 미개봉 시세보다 20% 이상 또는 1만원 이상 저렴</li>
+            <li><b>역대급 🚨🚨🚨🚨</b> — 역대최저가보다 싸거나, 인터넷 최저가보다 30% 이상 저렴</li>
+            <li><b>핫딜 🚨🚨</b> — 인터넷 최저가보다 15~30% 저렴</li>
+            <li><b>쟁여템 🚨</b> — 생필품·식품이 평소보다 10~15% 싸서 미리 사둘 만한 가격</li>
+            <li><b>쿠폰딜 🎁</b> — 쿠폰·카드 할인 등 조건부 혜택 (조건은 글에 표시해요)</li>
+            <li><b>과거딜</b> — 게시 후 한 달(30일)이 지나면 기본 목록에서 숨고, 과거딜을 눌렀을 때만 보여요</li>
+            <li><b>알림을 켜두세요 🔔</b> — 하루 4~5개만 엄선해서 올리고, 70~90% 할인급 진짜 역대급이 뜨면 개수 상관없이 바로 올려요</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer>
+        <div class="footer-card">
+          <p class="footer-title">실시간 핫딜은 오픈단톡방에서 먼저 만나요</p>
+          <p>인기 딜은 빠르게 품절되거나 가격이 올라갈 수 있어요. 알림을 켜두셔야 금방 품절되는 역대급 핫딜도 놓치지 않고 바로 잡으실 수 있어요.</p>
+          <a class="kakao-btn" href="https://open.kakao.com/o/gAXwli1i" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.87 5.36 4.68 6.79-.16.6-.72 2.62-.83 3.03-.14.51.19.5.4.36.17-.11 2.72-1.86 3.19-2.19.82.13 1.68.2 2.56.2 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>
+            꿀통 햄순이 핫딜방 입장하기
+          </a>
+        </div>
+        <p class="footer-notes">
+          쿠팡파트너스 활동으로 수수료를 지급받습니다.<br />
+          아카이브의 가격은 게시 당시 공개 와우회원 기준가이며, 품절·가격 변동이 있을 수 있습니다.<br />
+          2026년 12월 19일 기준 기록이에요.
+        </p>
+      </footer>
+    </div>
+
+    <div class="bottom-bar">
+      <a class="kakao-btn" href="https://open.kakao.com/o/gAXwli1i" target="_blank" rel="noopener noreferrer">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.87 5.36 4.68 6.79-.16.6-.72 2.62-.83 3.03-.14.51.19.5.4.36.17-.11 2.72-1.86 3.19-2.19.82.13 1.68.2 2.56.2 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>
+        꿀통 햄순이 핫딜방 입장하기
+      </a>
+    </div>
+
+    <script>
+      // 2026-12-19 기준 아카이브 데이터. 기본 정렬은 최신순(같은 날짜는 seq 큰 순, 그다음 할인율 큰 순)이고,
+      // 정렬 토글로 할인율순으로 바꿀 수 있다. 리셀 가능 가격 섹션은 목록 아래에 있다.
+      // posted(게시일)로부터 30일이 지난 딜은 기본 목록에서 숨고 '과거딜'에서만 보인다.
+      var DEALS = [
+        { name: "쿠팡 베이직 천연펄프 3겹 롤 화장지, 30m, 30개입", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "10,890원", date: "12/19", posted: "2026-12-19", seq: 2, discount: 42, compare: "타몰 최저 16,740원보다 35% 저렴 (5,850원 차이) · 1롤당 363원 · 정가 18,900원", url: "https://link.coupang.com/a/jAXcwNcFKS", img: "31", icon: "🧻" },
+        { name: "디어날라 남성 겨울양말 두꺼운 기모 방한 FREE 블랙 5개", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "4,900원", date: "12/19", posted: "2026-12-19", discount: 80, compare: "폴센트 역대급최저가 · 쿠팡 혼합 5개 7,700원 대비 약 36% 저렴 · 켤레당 980원 · 정가 24,900원", url: "https://link.coupang.com/a/jAXjM7s8uy", img: "30", icon: "🧦" },
+        { name: "위더스 여성용 심플무드핏 니삭스 3켤레 세트", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "3,990원", date: "12/18", posted: "2026-12-18", seq: 1, discount: 33, compare: "과거 중앙값 5,990원보다 약 33% 저렴 (2,000원 차이) · 지금까지 최저가 · 켤레당 1,330원 · 정가 7,900원", url: "https://link.coupang.com/a/jAd1rja4K4", img: "29", icon: "🧦" },
+        { name: "QCY 에일리버즈 프로 HT10 무선 이어폰", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "13,900원", date: "12/14", posted: "2026-12-14", discount: 63, compare: "다나와 최저 37,900원 대비 약 63% 저렴", url: "https://link.coupang.com/a/jsYCZTjpxk", img: "01", icon: "🎧" },
+        { name: "레이저 데드라인 블랙핑크 콜라보 유선 마우스", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "29,990원", date: "12/16", posted: "2026-12-16", discount: 57, compare: "공식스토어 쿠폰가 69,900원 대비 약 57% 저렴 · 역대최저 경신", url: "https://link.coupang.com/a/jwhqeAh1Ou", img: "02", icon: "🖱️" },
+        { name: "휘슬러 인덕션 시아믹 세라믹 팬 세트 2종", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "41,900원", date: "12/16", posted: "2026-12-16", discount: 47, compare: "다나와 78,660원 대비 약 47% 저렴", url: "https://link.coupang.com/a/jv8XuNQkqy", img: "03", icon: "🍳" },
+        { name: "휘슬러 카타니아 인덕션 프라이팬 28cm", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "61,900원", date: "12/14", posted: "2026-12-14", discount: 45, compare: "다나와 113,050원 대비 약 45% 저렴", url: "https://link.coupang.com/a/jsYDQPi6x2", img: "04", icon: "🍳" },
+        { name: "조지아 크래프트 아메리카노 470ml×24", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "17,480원", date: "12/18", posted: "2026-12-18", discount: 44.9, compare: "다나와 동일 최저 31,700원 대비 약 45% 저렴 · 오늘만 · 병당 728원", url: "https://link.coupang.com/a/jziwIMYkCb", img: "28", icon: "☕" },
+        { name: "AHC 리뉴에이지 토탈 4종 + 아이크림 기프트 세트", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "23,900원", date: "12/16", posted: "2026-12-16", discount: 41, compare: "다나와 동일 구성 40,500원 대비 약 41% 저렴", url: "https://link.coupang.com/a/jwPNEC3KdU", img: "05", icon: "🧴" },
+        { name: "라네즈 립 슬리핑 마스크 베리 세트", grade: "핫딜", sirens: "🚨🚨", price: "13,060원", date: "12/16", posted: "2026-12-16", discount: 36, compare: "다나와 최저 20,390원 대비 약 36% 저렴", url: "https://link.coupang.com/a/jvXMjgcKzY", img: "06", icon: "💄" },
+        { name: "어바웃톤 블러 파우더 팩트 02 라이트", grade: "핫딜", sirens: "🚨🚨", price: "6,880원", date: "12/16", posted: "2026-12-16", discount: 35, compare: "공식몰 10,500원 대비 약 35% 저렴", url: "https://link.coupang.com/a/jvXJah3biu", img: "07", icon: "💄" },
+        { name: "부케가르니 딥 클린 캡슐세제 100개입", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "7,950원", date: "12/15", posted: "2026-12-15", discount: null, compare: "역대최저 8,920원 경신", url: "https://link.coupang.com/a/jujfaERYd2", img: "08", icon: "🧺" },
+        { name: "쿤달 딥 클린 칫솔 16개입", grade: "핫딜", sirens: "🚨🚨", price: "15,210원", date: "12/15", posted: "2026-12-15", discount: 29, compare: "마켓컬리 21,500원 대비 약 29% 저렴", url: "https://link.coupang.com/a/jujgkK5PDE", img: "09", icon: "🪥" },
+        { name: "아띠래빗 까꿍놀이 하우스 아기텐트", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "39,400원", date: "12/15", posted: "2026-12-15", discount: 28, compare: "타몰 최저 54,800원 대비 약 28% 저렴 · 역대최저 경신", url: "https://link.coupang.com/a/juBWuQgwns", img: "10", icon: "⛺" },
+        { name: "매일바이오 ZERO 요구르트 190ml 24개", grade: "핫딜", sirens: "🚨🚨", price: "9,700원", date: "12/15", posted: "2026-12-15", discount: 27, compare: "타몰 최저 13,220원 대비 약 27% 저렴", url: "https://link.coupang.com/a/jujhubm0Sy", img: "11", icon: "🥛" },
+        { name: "HanilMedical 탄소열선 고급 전기요 HL-D205(25) 북극곰 L (135 x 180cm)", grade: "핫딜", sirens: "🚨🚨", price: "21,900원", date: "12/17", posted: "2026-12-17", discount: 24, compare: "다나와 동일 사이즈 최저 28,900원 무료배송보다 약 24% 저렴 · 최근 43일 중 최저가", url: "https://link.coupang.com/a/jxYfAcFblQ", img: "26", icon: "🛏️" },
+        { name: "에이지투웨니스 샤이닝 드롭 팩트 케이스+리필3 21호", grade: "핫딜", sirens: "🚨🚨", price: "22,900원", date: "12/17", posted: "2026-12-17", discount: 23, compare: "GS샵 동일 구성 29,900원 대비 약 23% 저렴", url: "https://link.coupang.com/a/jxB8hO5yQC", img: "12", icon: "💄" },
+        { name: "코카콜라 제로제로 350ml x 24캔", grade: "핫딜", sirens: "🚨🚨", price: "15,800원", date: "12/17", posted: "2026-12-17", discount: 21, compare: "다나와 동일 구성 24캔 최저 20,100원 무료배송보다 약 21% 저렴 · 최근 21일 중 최저가", url: "https://link.coupang.com/a/jxYhcPsNdQ", img: "27", icon: "🥤" },
+        { name: "리큐 진한겔 액상세제 리필 2.1L 4개", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "11,520원", date: "12/14", posted: "2026-12-14", discount: null, compare: null, url: "https://link.coupang.com/a/jsEoFb1KfY", img: "13", icon: "🧺" },
+        { name: "르샤트라1802 섬유유연제 5.7L", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "12,830원", date: "12/14", posted: "2026-12-14", discount: null, compare: null, url: "https://link.coupang.com/a/jsEpraFr6i", img: "14", icon: "🧺" },
+        { name: "코카콜라 제로 무라벨 370ml 24개", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "14,830원", date: "12/14", posted: "2026-12-14", discount: null, compare: null, url: "https://link.coupang.com/a/jsEqaVuz24", img: "15", icon: "🥤" },
+        { name: "케라시스 퍼퓸 샴푸 980ml 3개", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "12,930원", date: "12/14", posted: "2026-12-14", discount: null, compare: null, url: "https://link.coupang.com/a/jsEqTATEmi", img: "16", icon: "🧴" },
+        { name: "벨킨 BoostCharge 프로 Qi2 마그네틱 보조배터리 10000mAh", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "32,000원", date: "12/13", posted: "2026-12-13", discount: null, compare: null, url: "https://link.coupang.com/a/jrONJxXAjI", img: "17", icon: "🔋" },
+        { name: "팬틴 프레스티지 트리트먼트 300ml 3개", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "9,990원", date: "12/13", posted: "2026-12-13", discount: null, compare: null, url: "https://link.coupang.com/a/jrRqywlgMS", img: "18", icon: "🧴" },
+        { name: "카프 온풍기 KF-FH01", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "10,400원", date: "12/13", posted: "2026-12-13", discount: null, compare: null, url: "https://link.coupang.com/a/jrRrmxTyY8", img: "19", icon: "🔥" },
+        { name: "롯데월드 종합이용권 1Day 어른", grade: "핫딜", sirens: "🚨🚨", price: "39,000원", date: "12/13", posted: "2026-12-13", discount: null, compare: null, url: "https://link.coupang.com/a/jrQI7NneWO", img: "20", icon: "🎡" },
+        { name: "필립스 전기주전자 HD9318/90 1.7L", grade: "핫딜", sirens: "🚨🚨", price: "19,690원", date: "12/13", posted: "2026-12-13", discount: null, compare: null, url: "https://link.coupang.com/a/jrQIGQVPWu", img: "21", icon: "🫖" },
+        { name: "완전두유 검은콩 17곡 190ml 60개", grade: "핫딜", sirens: "🚨🚨", price: "18,800원", date: "12/14", posted: "2026-12-14", discount: null, compare: null, url: "https://link.coupang.com/a/jsEr7bSd7A", img: "22", icon: "🥛" },
+        { name: "아리얼 클렌징티슈 15매 10개", grade: null, sirens: "", price: "6,490원", date: "12/14", posted: "2026-12-14", discount: null, compare: null, url: "https://link.coupang.com/a/jtfINwRBVk", img: "23", icon: "🧻" },
+        { name: "쏘피한결 슈퍼롱 20개입 3개", grade: null, sirens: "", price: "11,900원", date: "12/14", posted: "2026-12-14", discount: null, compare: null, url: "https://link.coupang.com/a/jthDju9l1g", img: "24", icon: "🧻" },
+        { name: "코멧 천연펄프 키친타올 200매 4롤 2개", grade: "쟁여템", sirens: "🚨", price: "6,980원", date: "12/15", posted: "2026-12-15", discount: 13, compare: "낱개 구매 대비 약 13% 저렴", url: "https://link.coupang.com/a/jujj1dWoPk", img: "25", icon: "🧻" }
+      ];
+
+      var BADGE_CLASS = { "역대급": "badge--best", "핫딜": "badge--hot", "쟁여템": "badge--stock" };
+      // img/icon: 상품 사진 파일 번호와 이미지 로드 실패 시 보여줄 카테고리 아이콘
+
+      var grid = document.getElementById("deal-grid");
+      var noResult = document.getElementById("no-result");
+      var resultCount = document.getElementById("result-count");
+      var searchInput = document.getElementById("search");
+      var chips = document.querySelectorAll("#grade-chips .chip");
+      var sortBtns = document.querySelectorAll("#sort-toggle .sort-btn");
+      var activeFilter = "all";
+      var activeSort = "newest";
+
+      function pad(n) { return (n < 10 ? "0" : "") + n; }
+
+      function cardHTML(deal, rank) {
+        var badge = deal.grade
+          ? '<span class="badge ' + BADGE_CLASS[deal.grade] + '">' + deal.grade + ' <span class="badge-sirens">' + deal.sirens + "</span></span>"
+          : '<span class="badge badge--archive">등급 미기록</span>';
+        var compare = deal.compare
+          ? '<p class="card-compare" title="' + deal.compare + '">' + deal.compare.replace(/(약 \d+% 저렴|역대최저[^·]*경신)/g, '<span class="hl">$1</span>') + "</p>"
+          : '<p class="card-compare card-compare--none">비교 근거 기록 없음</p>';
+        var discount = deal.discount
+          ? '<span class="discount">-' + deal.discount + '%</span>'
+          : "";
+        return (
+          '<a class="card" href="' + deal.url + '" target="_blank" rel="noopener noreferrer sponsored" aria-label="' + deal.name + ' 쿠팡에서 보기">' +
+            '<div class="card-thumb-wrap" aria-hidden="true">' +
+              '<span>' + (deal.icon || "🍯") + "</span>" +
+              '<img class="card-thumb" src="assets/products/' + deal.img + '.jpg" alt="" loading="lazy" width="240" height="240" onerror="this.remove()" />' +
+              '<span class="rank">' + pad(rank) + "</span>" +
+            "</div>" +
+            '<div class="card-body">' +
+              '<div class="card-top">' + badge +
+                '<span class="card-date">' + deal.date + '<span class="date-suffix"> 게시</span></span>' +
+              "</div>" +
+              '<h3 class="card-name">' + deal.name + "</h3>" +
+              compare +
+              '<div class="card-price-row">' + discount +
+                '<span class="deal-btn"><span class="price">' + deal.price + "</span>" +
+                  '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>' +
+                "</span>" +
+              "</div>" +
+            "</div>" +
+          "</a>"
+        );
+      }
+
+      // 게시일(posted, "YYYY-MM-DD")로부터 한 달(30일)이 지난 딜은 과거딜로 본다.
+      // 새 딜을 추가할 때는 date("M/D")와 함께 posted를 적으면 자동으로 판정된다.
+      // posted가 없으면 date를 올해 날짜로 보고, 미래 날짜면 작년으로 간주한다.
+      var PAST_AFTER_DAYS = 30;
+      function postedDate(deal) {
+        if (deal.posted) {
+          var p = deal.posted.split("-");
+          return new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+        }
+        var parts = deal.date.split("/");
+        var today = new Date();
+        var d = new Date(today.getFullYear(), Number(parts[0]) - 1, Number(parts[1]));
+        if (d.getTime() > today.getTime()) d.setFullYear(d.getFullYear() - 1);
+        return d;
+      }
+      function isPast(deal) {
+        var today = new Date();
+        today.setHours(0, 0, 0, 0);
+        var ageDays = Math.round((today.getTime() - postedDate(deal).getTime()) / 86400000);
+        return ageDays >= PAST_AFTER_DAYS;
+      }
+      function dateValue(deal) {
+        return postedDate(deal).getTime();
+      }
+      function discountValue(deal) {
+        return deal.discount == null ? -1 : deal.discount;
+      }
+
+      // 칩 개수와 상단 통계는 과거딜을 뺀 현재 딜 기준으로 자동 계산한다.
+      function updateCounts() {
+        var current = DEALS.filter(function (deal) { return !isPast(deal); });
+        var past = DEALS.length - current.length;
+        function countGrade(grade) {
+          return current.filter(function (deal) { return deal.grade === grade; }).length;
+        }
+        var counts = {
+          "all": current.length,
+          "resale": 0,
+          "역대급": countGrade("역대급"),
+          "핫딜": countGrade("핫딜"),
+          "쟁여템": countGrade("쟁여템"),
+          "coupon": 0,
+          "past": past
+        };
+        chips.forEach(function (chip) {
+          var el = chip.querySelector(".chip-count");
+          if (el) el.textContent = counts[chip.getAttribute("data-filter")];
+        });
+        document.getElementById("stat-total").textContent = current.length + "개";
+        document.getElementById("stat-best").textContent = countGrade("역대급") + "개";
+      }
+
+      function render() {
+        var query = searchInput.value.trim().toLowerCase();
+        // 과거딜을 눌렀을 때만 한 달 지난 딜을 보여주고, 그 외 보기에서는 숨긴다.
+        var pool = DEALS.filter(function (deal) {
+          return activeFilter === "past" ? isPast(deal) : !isPast(deal);
+        });
+        // 보이는 범위를 먼저 정렬해 순위 번호를 매기고, 그다음 등급 필터·검색을 적용한다.
+        var sorted = pool.map(function (deal) { return { deal: deal, index: DEALS.indexOf(deal) }; });
+        sorted.sort(function (a, b) {
+          if (activeSort === "discount") {
+            return discountValue(b.deal) - discountValue(a.deal)
+              || dateValue(b.deal) - dateValue(a.deal)
+              || a.index - b.index;
+          }
+          return dateValue(b.deal) - dateValue(a.deal)
+            || (b.deal.seq || 0) - (a.deal.seq || 0)
+            || discountValue(b.deal) - discountValue(a.deal)
+            || a.index - b.index;
+        });
+        var visible = [];
+        sorted.forEach(function (item, i) {
+          var deal = item.deal;
+          var gradeOk = activeFilter === "all" || activeFilter === "past"
+            || (activeFilter === "none" ? deal.grade === null : deal.grade === activeFilter);
+          var queryOk = !query || deal.name.toLowerCase().indexOf(query) !== -1;
+          if (gradeOk && queryOk) visible.push({ deal: deal, rank: i + 1 });
+        });
+        grid.innerHTML = visible.map(function (item) { return cardHTML(item.deal, item.rank); }).join("");
+        noResult.textContent = activeFilter === "resale"
+          ? "아직 리셀 가능 가격 딜이 없어요. 당근·중고나라 미개봉 시세보다 20% 이상 또는 1만원 이상 저렴한 딜이 나오면 여기에 모아둘게요."
+          : activeFilter === "coupon"
+          ? "아직 쿠폰딜이 없어요. 쿠폰·카드 할인 조건부 딜이 나오면 여기에 모아둘게요."
+          : activeFilter === "past"
+          ? (query
+              ? "과거딜에서 찾는 딜이 없어요. 다른 상품명으로 검색해 보세요."
+              : "아직 과거딜이 없어요. 게시 후 한 달(30일)이 지난 딜은 기본 목록에서 숨고 여기에 모여요.")
+          : "찾는 딜이 없어요. 다른 상품명으로 검색해 보세요.";
+        noResult.classList.toggle("show", visible.length === 0);
+        resultCount.textContent = visible.length + "개 · "
+          + (activeSort === "discount" ? "할인율순" : "최신순") + " · 게시 당시 와우가";
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          activeFilter = chip.getAttribute("data-filter");
+          chips.forEach(function (c) {
+            var on = c === chip;
+            c.classList.toggle("active", on);
+            c.setAttribute("aria-pressed", on ? "true" : "false");
+          });
+          render();
+        });
+      });
+      sortBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeSort = btn.getAttribute("data-sort");
+          sortBtns.forEach(function (b) {
+            var on = b === btn;
+            b.classList.toggle("active", on);
+            b.setAttribute("aria-pressed", on ? "true" : "false");
+          });
+          render();
+        });
+      });
+      searchInput.addEventListener("input", render);
+
+      updateCounts();
+      render();
+    </script>
+  </body>
+</html>
