@@ -511,7 +511,7 @@
           </div>
           <p class="tagline">꿀딜만 골라 꿀통에 담아와요. <b>인터넷 최저가보다 확실히 쌀 때만</b> 올려요!</p>
           <div class="hero-bottom">
-            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">48개</b> · 역대급 <b id="stat-best">27개</b></span>
+            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">53개</b> · 역대급 <b id="stat-best">29개</b></span>
           </div>
           <div class="hero-cta">
             <p class="hero-cta-title">방에 들어와야 실시간 핫딜을 바로 보고 놓치지 않아요!</p>
@@ -537,11 +537,11 @@
 
         <div class="controls">
           <div class="grade-chips" id="grade-chips" role="group" aria-label="등급 필터">
-            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">48</span></button>
+            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">53</span></button>
             <button type="button" class="chip" data-filter="resale" aria-pressed="false">💸 리셀 가능 가격 <span class="chip-count">0</span></button>
-            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">27</span></button>
-            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">8</span></button>
-            <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">10</span></button>
+            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">29</span></button>
+            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">9</span></button>
+            <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">12</span></button>
             <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">💡 쟁여템 <span class="chip-count">1</span></button>
             <button type="button" class="chip" data-filter="coupon" aria-pressed="false">🎁 쿠폰딜 <span class="chip-count">0</span></button>
             <button type="button" class="chip" data-filter="past" aria-pressed="false">과거딜 <span class="chip-count">0</span></button>
@@ -601,6 +601,11 @@
       // 정렬 토글로 할인율순으로 바꿀 수 있다. 리셀 가능 가격 섹션은 목록 아래에 있다.
       // posted(게시일)로부터 30일이 지난 딜은 기본 목록에서 숨고 '과거딜'에서만 보인다.
       var DEALS = [
+        { name: "사조프레시미트 미국산 돈목전지 간장 불고기 3kg×2박스(냉동)", grade: "특가", sirens: "🔥🔥🔥", price: "53,350원", date: "12/20", posted: "2026-12-20", seq: 10, discount: 47.6, compare: "3주 평균가 101,750원 대비 47.6% 저렴 · 총 6kg, 100g당 889원 · 관측최저 50,180원(역대최저 아님)", url: "https://link.coupang.com/a/jDwVODyzds", img: "53", icon: "🥩" },
+        { name: "그로스팟 뭐든부착 초강력 투명 양면 접착패드 30P", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "5,000원", date: "12/20", posted: "2026-12-20", seq: 9, discount: 46.5, compare: "3주 평균가 9,342원 대비 46.5% 저렴 · 역대최저 · 개당 167원 · 정상가 6,500원", url: "https://link.coupang.com/a/jDwR9mGjim", img: "52", icon: "📎" },
+        { name: "허니팟츠 원터치 싱크대 음식물거름망 거치대 옐로우 2개", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "5,010원", date: "12/20", posted: "2026-12-20", seq: 8, discount: 40, compare: "3주 평균가 8,354원 대비 40.0% 저렴 · 역대최저 · 개당 2,505원 · 정상가 30,000원", url: "https://link.coupang.com/a/jDwQYk3iF2", img: "51", icon: "🚰" },
+        { name: "코멧 오래가는 군인핫팩 포켓용 대용량 핫팩 160g, 30개", grade: "핫딜", sirens: "🚨🚨", price: "10,990원", date: "12/20", posted: "2026-12-20", seq: 7, discount: 13.1, compare: "공개 기준가 12,650원 대비 13.1% 저렴 · 개당 366원 · 폴센트 역대급최저가 배지(하락 3%) · 정상가 20,400원", url: "https://link.coupang.com/a/jDnq6Wys6S", img: "50", icon: "🔥" },
+        { name: "1+1 라비룸 고급형 초경량 EVA 롱 레인코트 남녀공용 다회용 우비", grade: "핫딜", sirens: "🚨🚨", price: "10,000원", date: "12/20", posted: "2026-12-20", seq: 6, discount: 11, compare: "다나와 옥션 동일 상품 11,240원 대비 11.0% 저렴 · G마켓 실가 11,880원 · 폴센트 역대급최저가 배지 · 정상가 16,500원", url: "https://link.coupang.com/a/jDjOyw4EIS", img: "49", icon: "🧥" },
         { name: "센소다인 멀티케어 치약 100g 5개", grade: "특가", sirens: "🔥🔥🔥", price: "15,160원", date: "12/20", posted: "2026-12-20", seq: 5, discount: 25.7, compare: "폴센트 타몰 동일구성 최저 20,390원 대비 25.7% 저렴 · 1개당 3,032원 · 정상가 18,950원", url: "https://link.coupang.com/a/jCAactFDkO", img: "48", icon: "🦷" },
         { name: "잠백이 저스트 크레아틴 모노 하이드레이트 1.2kg", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "17,990원", date: "12/20", posted: "2026-12-20", seq: 4, discount: 34, compare: "폴센트 역대급최저가 배지 · 하락 34% · 100g당 1,499원 · 정상가 24,990원", url: "https://link.coupang.com/a/jCz1QV8njo", img: "47", icon: "💪" },
         { name: "코멧 홈 누빔 매트리스 패드 네이비 슈퍼싱글", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "7,890원", date: "12/20", posted: "2026-12-20", seq: 3, discount: 34, compare: "폴센트 역대급최저가 배지 · 하락 34% · 정상가 20,900원", url: "https://link.coupang.com/a/jCz4y5LlK0", img: "46", icon: "🛏️" },
