@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>꿀통 햄순이 제품 링크</title>
+    <meta name="description" content="꿀통 햄순이 영상 속 제품 링크를 테마별로 모아뒀어요. 가성비 가습기 TOP5, 자취생 무선청소기 TOP5" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <style>
+      :root {
+        --bg: #f6f4ef;
+        --surface: #ffffff;
+        --surface-2: #fbf8f1;
+        --ink: #241a0e;
+        --ink-2: #5c4f3d;
+        --ink-3: #8a7c66;
+        --line: #e8e0d0;
+        --honey: #f59e0b;
+        --honey-deep: #b45309;
+        --honey-soft: #fef3c7;
+        --brown: #3b2a16;
+        --red: #dc2626;
+        --red-soft: #fef2f2;
+        --kakao: #fee500;
+        --kakao-ink: #191600;
+        --shadow: 0 1px 2px rgba(59, 42, 22, .05), 0 8px 24px -12px rgba(59, 42, 22, .18);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #171310;
+          --surface: #221c16;
+          --surface-2: #2a221a;
+          --ink: #f5ede0;
+          --ink-2: #cbbca4;
+          --ink-3: #9c8b72;
+          --line: #3a3026;
+          --honey: #fbbf24;
+          --honey-deep: #f59e0b;
+          --honey-soft: #3a2c10;
+          --brown: #100c08;
+          --red: #f87171;
+          --red-soft: #3a1717;
+          --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px -12px rgba(0,0,0,.55);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+          "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+        line-height: 1.55;
+        padding-bottom: calc(58px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      @media (min-width: 721px) {
+        body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+      }
+      a { color: inherit; }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 12px; }
+      @media (min-width: 721px) { .wrap { padding: 0 24px; } }
+
+      /* 상단 대가성 고지 */
+      .disclosure {
+        background: var(--brown);
+        color: #f5e6c8;
+        text-align: center;
+        font-size: 11.5px;
+        font-weight: 600;
+        letter-spacing: .01em;
+        padding: 5px 16px;
+      }
+
+      /* 헤더: 작은 프로필 + 제목 + 카톡 버튼 */
+      header.hero { padding: 8px 0 0; }
+      .hero-card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        box-shadow: var(--shadow);
+        padding: 14px;
+      }
+      .hero-top { display: flex; align-items: center; gap: 13px; }
+      .hero-img {
+        width: 78px; height: 78px; flex: none;
+        border-radius: 20px;
+        object-fit: cover;
+        border: 1px solid var(--line);
+        background: #f7f3ec;
+      }
+      .hero-text { flex: 1; min-width: 0; }
+      .hero h1 {
+        margin: 0;
+        font-size: 27px;
+        line-height: 1.18;
+        font-weight: 900;
+        letter-spacing: -.03em;
+        word-break: keep-all;
+      }
+      .hero h1 .accent { color: var(--honey-deep); }
+      .hero .tagline {
+        margin: 8px 0 0;
+        color: var(--ink-2);
+        font-size: 18px;
+        line-height: 1.38;
+        font-weight: 650;
+        word-break: keep-all;
+      }
+      .hero .tagline b { color: var(--ink); font-weight: 850; }
+      .hero-bottom { margin-top: 9px; }
+      .hero-stats {
+        font-size: 13.5px; font-weight: 750; color: var(--ink-2);
+        word-break: keep-all;
+      }
+      .hero-stats b { color: var(--honey-deep); }
+      .hero-cta { margin-top: 12px; }
+      .hero-cta-ment {
+        margin: 0 0 8px;
+        text-align: center;
+        font-size: 13.5px;
+        font-weight: 700;
+        color: var(--ink-2);
+        word-break: keep-all;
+      }
+      .hero-cta-ment b { color: var(--honey-deep); font-weight: 850; }
+      .kakao-btn {
+        display: flex; align-items: center; justify-content: center; gap: 7px;
+        background: var(--kakao);
+        color: var(--kakao-ink);
+        font-weight: 800;
+        font-size: 15px;
+        text-decoration: none;
+        border-radius: 11px;
+        padding: 8px 13px;
+        width: 100%;
+        min-height: 46px;
+        white-space: nowrap;
+        transition: transform .12s ease, filter .12s ease;
+      }
+      .kakao-btn:hover { filter: brightness(.97); }
+      .kakao-btn:active { transform: scale(.99); }
+      .kakao-btn svg { flex: none; }
+      @media (min-width: 721px) {
+        header.hero { padding-top: 22px; }
+        .hero-card { padding: 22px 26px; border-radius: 22px; }
+        .hero-top { gap: 20px; }
+        .hero-img { width: 104px; height: 104px; border-radius: 26px; }
+        .hero h1 { font-size: 42px; white-space: nowrap; }
+        .hero .tagline { font-size: 22px; margin-top: 10px; }
+        .hero-stats { font-size: 15px; }
+        .hero-cta { margin-top: 14px; }
+        .hero-cta-ment { font-size: 15px; }
+        .kakao-btn { padding: 12px 24px; font-size: 15.5px; min-height: 50px; }
+      }
+
+      /* 테마 폴더: <details class="folder"> 블록을 복사해 새 테마를 맨 위에 추가 */
+      section.folders { margin-top: 10px; display: flex; flex-direction: column; gap: 10px; }
+      @media (min-width: 721px) { section.folders { margin-top: 16px; gap: 14px; } }
+      .folder {
+        background: var(--surface-2);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        box-shadow: var(--shadow);
+        padding: 8px;
+      }
+      .folder > summary {
+        list-style: none; cursor: pointer; -webkit-tap-highlight-color: transparent;
+        display: flex; align-items: center; gap: 11px;
+        padding: 6px 6px 6px 8px; border-radius: 12px; min-height: 56px;
+      }
+      .folder > summary::-webkit-details-marker { display: none; }
+      .folder > summary:focus-visible { outline: 2px solid var(--honey); outline-offset: 2px; }
+      .folder-icon {
+        flex: none; width: 44px; height: 44px; border-radius: 13px;
+        background: var(--honey-soft); border: 1px solid var(--line);
+        display: grid; place-items: center; font-size: 22px;
+      }
+      .folder-head { flex: 1; min-width: 0; }
+      .folder-head .tag {
+        display: inline-block; background: var(--red-soft); color: var(--red);
+        font-size: 10.5px; font-weight: 800;
+        padding: 2px 7px; border-radius: 999px; margin-bottom: 3px;
+      }
+      .folder-head h2 {
+        margin: 0; font-size: 18px; font-weight: 850;
+        letter-spacing: -.02em; line-height: 1.25; word-break: keep-all;
+      }
+      .folder-head p { margin: 2px 0 0; font-size: 12.5px; font-weight: 650; color: var(--ink-3); }
+      .chev {
+        flex: none; width: 34px; height: 34px; border-radius: 50%;
+        background: var(--surface); border: 1px solid var(--line);
+        display: grid; place-items: center;
+        font-size: 15px; font-weight: 900; color: var(--honey-deep);
+        transition: transform .22s ease;
+      }
+      .folder[open] > summary .chev { transform: rotate(180deg); }
+      .folder-body { padding: 4px 0 2px; }
+      /* 과거 추천: 한 달 지난 테마는 이 접힌 섹션을 눌렀을 때만 노출 */
+      .folder[hidden] { display: none; }
+      .folder--past { background: var(--surface); }
+      .folder--past .folder-icon { background: var(--bg); }
+      .past-list { display: flex; flex-direction: column; gap: 10px; }
+      .past-list .folder { box-shadow: none; }
+      @media (min-width: 721px) { .past-list { gap: 14px; } }
+      @media (min-width: 721px) {
+        .folder { padding: 12px; border-radius: 20px; }
+        .folder-icon { width: 52px; height: 52px; font-size: 26px; border-radius: 15px; }
+        .folder-head h2 { font-size: 22px; }
+        .folder-head p { font-size: 13.5px; }
+      }
+
+      /* 제품 카드: 컴팩트 2열 그리드, 카드 전체가 링크 */
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+      }
+      @media (min-width: 721px) {
+        .grid { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+        .card { padding: 12px; gap: 12px; }
+        .card-thumb-wrap { width: 78px; }
+        .card-name { font-size: 14.5px; }
+        .card-meta { font-size: 12px; }
+        .price { font-size: 17.5px; }
+        .deal-btn { min-height: 38px; padding: 6px 13px; }
+      }
+      @media (min-width: 1024px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        box-shadow: var(--shadow);
+        padding: 8px;
+        display: flex;
+        gap: 8px;
+        min-width: 0;
+        text-decoration: none;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .card:focus-visible { outline: 2px solid var(--honey); outline-offset: 2px; }
+      .card-thumb-wrap {
+        position: relative;
+        width: 48px; min-height: 48px; align-self: stretch; flex: none;
+        border-radius: 10px;
+        overflow: hidden;
+        background: #fff;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 30px;
+      }
+      .card-thumb {
+        position: absolute; inset: 0;
+        width: 100%; height: 100%;
+        object-fit: cover;
+        background: #fff;
+      }
+      .card-body {
+        flex: 1; min-width: 0;
+        display: flex; flex-direction: column; gap: 3px;
+      }
+      .card-top { display: flex; align-items: center; gap: 6px; }
+      .badge {
+        font-size: 10px; font-weight: 800;
+        border-radius: 999px; padding: 2px 6px;
+        white-space: nowrap;
+        background: var(--honey-soft); color: var(--honey-deep);
+      }
+      .badge--first { background: var(--red-soft); color: var(--red); }
+      .card-date { margin-left: auto; flex: none; font-size: 10.5px; color: var(--ink-3); font-weight: 600; white-space: nowrap; }
+      .card-name {
+        margin: 0;
+        font-size: 13px;
+        font-weight: 700;
+        line-height: 1.32;
+        letter-spacing: -.01em;
+        word-break: keep-all;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        min-height: 2.64em;
+      }
+      .card-meta {
+        margin: 0; font-size: 10.5px; letter-spacing: -.02em; line-height: 1.4; color: var(--ink-2);
+        font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      }
+      .card-meta .star { color: var(--honey-deep); font-weight: 850; }
+      .card-price-row {
+        margin-top: auto;
+        display: flex; align-items: center; gap: 4px;
+        padding-top: 2px;
+      }
+      .price-note { font-size: 11px; color: var(--ink-3); font-weight: 600; }
+      .deal-btn {
+        margin-left: auto;
+        display: flex; align-items: center; justify-content: center; gap: 3px;
+        background: var(--brown);
+        color: #ffd97a;
+        font-weight: 800;
+        border-radius: 999px;
+        padding: 4px 7px;
+        min-height: 30px;
+        flex: none;
+        white-space: nowrap;
+        transition: filter .12s ease, transform .12s ease;
+      }
+      .price { font-size: 12.5px; font-weight: 850; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+      .card:hover .deal-btn { filter: brightness(1.25); }
+      .card:active .deal-btn { transform: scale(.99); }
+      @media (prefers-color-scheme: dark) {
+        .deal-btn { background: var(--honey); color: #241a0e; }
+        .card:hover .deal-btn { filter: brightness(1.08); }
+      }
+
+      footer { margin: 24px 0 20px; }
+      .footer-card {
+        background: var(--brown);
+        color: #e9dcc3;
+        border-radius: 20px;
+        padding: 20px 18px;
+        text-align: center;
+      }
+      .footer-card .footer-title { font-size: 19px; font-weight: 800; color: #fff7e6; margin: 0 0 8px; word-break: keep-all; }
+      .footer-card p { margin: 0 auto 18px; font-size: 14.5px; max-width: 520px; word-break: keep-all; }
+      .footer-card .kakao-btn { max-width: 420px; margin: 0 auto; }
+      .footer-notes {
+        margin-top: 18px;
+        font-size: 12.5px;
+        color: var(--ink-3);
+        text-align: center;
+        line-height: 1.7;
+        word-break: keep-all;
+      }
+
+      /* 모바일 하단 고정 카톡 버튼 */
+      .bottom-bar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+        padding: 8px 12px calc(8px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        background: color-mix(in srgb, var(--bg) 86%, transparent);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-top: 1px solid var(--line);
+      }
+      .bottom-bar .kakao-btn { min-height: 42px; font-size: 14px; }
+      @media (min-width: 721px) { .bottom-bar { display: none; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        * { transition: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="disclosure">쿠팡 파트너스 활동으로 수수료를 지급받습니다</div>
+
+    <div class="wrap">
+      <header class="hero">
+        <div class="hero-card">
+          <div class="hero-top">
+            <img class="hero-img" src="assets/hamsuni.webp" alt="꿀통과 꿀 디퍼를 든 꿀통 햄순이 햄스터 일러스트" width="208" height="208" />
+            <div class="hero-text">
+              <h1><span class="accent">꿀통 햄순이</span><br />제품 링크</h1>
+            </div>
+          </div>
+          <p class="tagline">꿀딜만 골라 꿀통에 담아와요. <b>영상 속 그 제품들</b>을 테마별로 모아뒀어요!</p>
+          <div class="hero-bottom">
+            <span class="hero-stats">테마 폴더를 눌러 펼쳐보세요 · 테마 <b id="stat-themes">2개</b> · 제품 <b id="stat-products">10개</b></span>
+          </div>
+          <div class="hero-cta">
+            <p class="hero-cta-ment">방에 들어와야 <b>실시간 핫딜</b>을 바로 보고 놓치지 않아요!</p>
+            <a class="kakao-btn" href="https://open.kakao.com/o/gAXwli1i" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.87 5.36 4.68 6.79-.16.6-.72 2.62-.83 3.03-.14.51.19.5.4.36.17-.11 2.72-1.86 3.19-2.19.82.13 1.68.2 2.56.2 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>
+              꿀통 햄순이 핫딜방 입장하기
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <!-- 테마 폴더 목록: 새 테마는 <details class="folder" data-date="가격 기준일 YYYY-MM-DD"> 블록을 복사해 맨 위에 추가 (기본 접힘, 기준일로부터 30일 지나면 아래 과거 추천으로 자동 이동) -->
+      <section class="folders" aria-label="테마별 제품 링크">
+
+        <details class="folder" data-date="2026-12-17">
+          <summary>
+            <span class="folder-icon" aria-hidden="true">💧</span>
+            <span class="folder-head">
+              <span class="tag">최신 영상</span>
+              <h2>가성비 가습기 TOP5</h2>
+              <p>제품 5개 · 2026년 12월 17일 가격 확인</p>
+            </span>
+            <span class="chev" aria-hidden="true">⌄</span>
+          </summary>
+          <div class="folder-body">
+            <div class="grid">
+              <a class="card" href="https://link.coupang.com/a/jxGKteT1BQ" target="_blank" rel="noopener noreferrer sponsored" aria-label="홈플래닛 RD210 4L 쿠팡에서 보기">
+                <div class="card-thumb-wrap" aria-hidden="true"><span>💧</span><img class="card-thumb" src="assets/humidifier/1.jpg" alt="" loading="lazy" width="240" height="240" onerror="this.remove()" /></div>
+                <div class="card-body">
+                  <div class="card-top"><span class="badge badge--first">👑 1위</span><span class="card-date">12/17 확인</span></div>
+                  <h3 class="card-name">홈플래닛 RD210 4L</h3>
+                  <p class="card-meta"><span class="star">★4.5</span> 리뷰 52,186개</p>
+                  <div class="card-price-row"><span class="deal-btn"><span class="price">5,690원</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></div>
+                </div>
+              </a>
+
+              <a class="card" href="https://link.coupang.com/a/jxGLlNU1Iq" target="_blank" rel="noopener noreferrer sponsored" aria-label="Rotima J6 4L 쿠팡에서 보기">
+                <div class="card-thumb-wrap" aria-hidden="true"><span>💧</span><img class="card-thumb" src="assets/humidifier/2.jpg" alt="" loading="lazy" width="240" height="240" onerror="this.remove()" /></div>
+                <div class="card-body">
+                  <div class="card-top"><span class="badge">2위</span><span class="card-date">12/17 확인</span></div>
+                  <h3 class="card-name">Rotima J6 4L</h3>
+                  <p class="card-meta"><span class="star">★5.0</span> 리뷰 5,332개</p>
+                  <div class="card-price-row"><span class="deal-btn"><span class="price">8,900원</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></div>
+                </div>
+              </a>
+
+              <a class="card" href="https://link.coupang.com/a/jxGNhkYkTc" target="_blank" rel="noopener noreferrer sponsored" aria-label="한경희 HAAN-HD700M 4L 쿠팡에서 보기">
+                <div class="card-thumb-wrap" aria-hidden="true"><span>💧</span><img class="card-thumb" src="assets/humidifier/3.jpg" alt="" loading="lazy" width="240" height="240" onerror="this.remove()" /></div>
+                <div class="card-body">
+                  <div class="card-top"><span class="badge">3위</span><span class="card-date">12/17 확인</span></div>
+                  <h3 class="card-name">한경희 HAAN-HD700M 4L</h3>
+                  <p class="card-meta"><span class="star">★4.5</span> 리뷰 4,567개</p>
+                  <div class="card-price-row"><span class="deal-btn"><span class="price">10,400원</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></div>
+                </div>
+              </a>
+
+              <a class="card" href="https://link.coupang.com/a/jxGxa4PcPs" target="_blank" rel="noopener noreferrer sponsored" aria-label="오아 무드1000 1L 쿠팡에서 보기">
+                <div class="card-thumb-wrap" aria-hidden="true"><span>💧</span><img class="card-thumb" src="assets/humidifier/4.jpg" alt="" loading="lazy" width="240" height="240" onerror="this.remove()" /></div>
+                <div class="card-body">
+                  <div class="card-top"><span class="badge">4위</span><span class="card-date">12/17 확인</span></div>
+                  <h3 class="card-name">오아 무드1000 1L</h3>
+                  <p class="card-meta"><span class="star">★4.5</span> 리뷰 5,892개</p>
+                  <div class="card-price-row"><span class="deal-btn"><span class="price">18,620원</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></div>
+                </div>
+              </a>
+
+              <a class="card" href="https://link.coupang.com/a/jxGx15mQiy" target="_blank" rel="noopener noreferrer sponsored" aria-label="샤오미 스마트 가습기2 4.5L 쿠팡에서 보기">
+                <div class="card-thumb-wrap" aria-hidden="true"><span>💧</span><img class="card-thumb" src="assets/humidifier/5.jpg" alt="" loading="lazy" width="240" height="240" onerror="this.remove()" /></div>
+                <div class="card-body">
+                  <div class="card-top"><span class="badge">5위</span><span class="card-date">12/17 확인</span></div>
+                  <h3 class="card-name">샤오미 스마트 가습기2 4.5L</h3>
+                  <p class="card-meta"><span class="star">★4.5</span> 리뷰 3,032개</p>
+                  <div class="card-price-row"><span class="deal-btn"><span class="price">59,900원</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </details>
+
+        <details class="folder" data-date="2026-12-14">
+          <summary>
+            <span class="folder-icon" aria-hidden="true">🧹</span>
+            <span class="folder-head">
+              <span class="tag">영상 속 그 제품들</span>
+              <h2>자취생 무선청소기 TOP5</h2>
+              <p>제품 5개 · 2026년 12월 14일 가격 확인</p>
+            </span>
+            <span class="chev" aria-hidden="true">⌄</span>
+          </summary>
+          <div class="folder-body">
+            <div class="grid">
+              <a class="card" href="https://link.coupang.com/a/jtsHjrBWma" target="_blank" rel="noopener noreferrer sponsored" aria-label="홈리아 HA-330W 쿠팡에서 보기">
+                <div class="card-thumb-wrap" aria-hidden="true"><span>🧹</span><img class="card-thumb" src="assets/vacuum/1.jpg" alt="" loading="lazy" width="240" height="240" onerror="this.remove()" /></div>
+                <div class="card-body">
+                  <div class="card-top"><span class="badge badge--first">👑 1위</span><span class="card-date">12/14 확인</span></div>
+                  <h3 class="card-name">홈리아 HA-330W</h3>
+                  <p class="card-meta"><span class="star">★4.8</span> 리뷰 14,054개</p>
+                  <div class="card-price-row"><span class="deal-btn"><span class="price">89,820원</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></div>
+                </div>
+              </a>
+
+              <a class="card" href="https://link.coupang.com/a/jtsGwSlYJw" target="_blank" rel="noopener noreferrer sponsored" aria-label="비브르 V25000 쿠팡에서 보기">
+                <div class="card-thumb-wrap" aria-hidden="true"><span>🧹</span><img class="card-thumb" src="assets/vacuum/2.jpg" alt="" loading="lazy" width="240" height="240" onerror="this.remove()" /></div>
+                <div class="card-body">
+                  <div class="card-top"><span class="badge">2위</span><span class="card-date">12/14 확인</span></div>
+                  <h3 class="card-name">비브르 V25000</h3>
+                  <p class="card-meta"><span class="star">★4.7</span> 리뷰 31,617개</p>
+                  <div class="card-price-row"><span class="deal-btn"><span class="price">113,100원</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></div>
+                </div>
+              </a>
+
+              <a class="card" href="https://link.coupang.com/a/jtsFN17TTo" target="_blank" rel="noopener noreferrer sponsored" aria-label="샤오미 P30 쿠팡에서 보기">
+                <div class="card-thumb-wrap" aria-hidden="true"><span>🧹</span><img class="card-thumb" src="assets/vacuum/3.jpg" alt="" loading="lazy" width="240" height="240" onerror="this.remove()" /></div>
+                <div class="card-body">
+                  <div class="card-top"><span class="badge">3위</span><span class="card-date">12/14 확인</span></div>
+                  <h3 class="card-name">샤오미 P30</h3>
+                  <p class="card-meta">가볍고 Type-C 충전</p>
+                  <div class="card-price-row"><span class="deal-btn"><span class="price">80,600원</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></div>
+                </div>
+              </a>
+
+              <a class="card" href="https://link.coupang.com/a/jtsE5ZKlIO" target="_blank" rel="noopener noreferrer sponsored" aria-label="에어르 더 그램 쿠팡에서 보기">
+                <div class="card-thumb-wrap" aria-hidden="true"><span>🧹</span><img class="card-thumb" src="assets/vacuum/4.jpg" alt="" loading="lazy" width="240" height="240" onerror="this.remove()" /></div>
+                <div class="card-body">
+                  <div class="card-top"><span class="badge">4위</span><span class="card-date">12/14 확인</span></div>
+                  <h3 class="card-name">에어르 더 그램</h3>
+                  <p class="card-meta"><span class="star">★4.7</span> 리뷰 1,362개</p>
+                  <div class="card-price-row"><span class="deal-btn"><span class="price">36,900원</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></div>
+                </div>
+              </a>
+
+              <a class="card" href="https://link.coupang.com/a/jtsEmc46tE" target="_blank" rel="noopener noreferrer sponsored" aria-label="클래파 미니 BVC-H10 쿠팡에서 보기">
+                <div class="card-thumb-wrap" aria-hidden="true"><span>🧹</span><img class="card-thumb" src="assets/vacuum/5.jpg" alt="" loading="lazy" width="240" height="240" onerror="this.remove()" /></div>
+                <div class="card-body">
+                  <div class="card-top"><span class="badge">5위</span><span class="card-date">12/14 확인</span></div>
+                  <h3 class="card-name">클래파 미니 BVC-H10</h3>
+                  <p class="card-meta"><span class="star">★4.6</span> 리뷰 28,852개</p>
+                  <div class="card-price-row"><span class="deal-btn"><span class="price">19,710원</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </details>
+        <!-- 과거 추천: 가격 기준일(data-date)로부터 30일 지난 테마가 자동으로 여기로 이동해, 눌렀을 때만 노출 -->
+        <details class="folder folder--past" id="past-recommendations" hidden>
+          <summary>
+            <span class="folder-icon" aria-hidden="true">📦</span>
+            <span class="folder-head">
+              <h2>과거 추천</h2>
+              <p id="past-count">한 달 지난 추천 모아보기</p>
+            </span>
+            <span class="chev" aria-hidden="true">⌄</span>
+          </summary>
+          <div class="folder-body">
+            <div class="past-list" id="past-list"></div>
+          </div>
+        </details>
+      </section>
+
+      <footer>
+        <div class="footer-card">
+          <p class="footer-title">실시간 핫딜은 오픈단톡방에서 먼저 만나요</p>
+          <p>인기 딜은 빠르게 품절되거나 가격이 올라갈 수 있어요. 알림을 켜두셔야 금방 품절되는 역대급 핫딜도 놓치지 않고 바로 잡으실 수 있어요.</p>
+          <a class="kakao-btn" href="https://open.kakao.com/o/gAXwli1i" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.87 5.36 4.68 6.79-.16.6-.72 2.62-.83 3.03-.14.51.19.5.4.36.17-.11 2.72-1.86 3.19-2.19.82.13 1.68.2 2.56.2 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>
+            꿀통 햄순이 핫딜방 입장하기
+          </a>
+        </div>
+        <p class="footer-notes">
+          쿠팡 파트너스 활동으로 수수료를 지급받습니다.<br />
+          가습기 가격은 2026년 12월 17일, 무선청소기 가격은 2026년 12월 14일 확인 기준이며 쿠팡 사정에 따라 바뀔 수 있어요.<br />
+          구매 전 최종 가격을 꼭 확인해 주세요.
+        </p>
+      </footer>
+    </div>
+
+    <div class="bottom-bar">
+      <a class="kakao-btn" href="https://open.kakao.com/o/gAXwli1i" target="_blank" rel="noopener noreferrer">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.87 5.36 4.68 6.79-.16.6-.72 2.62-.83 3.03-.14.51.19.5.4.36.17-.11 2.72-1.86 3.19-2.19.82.13 1.68.2 2.56.2 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>
+        꿀통 햄순이 핫딜방 입장하기
+      </a>
+    </div>
+    <script>
+      // 가격 기준일(data-date)로부터 30일 지난 테마 폴더는 기본 목록에서 빼고
+      // 맨 아래 '과거 추천' 접힌 섹션으로 옮겨, 눌렀을 때만 보이게 한다.
+      (function () {
+        var PAST_AFTER_DAYS = 30;
+        var pastSection = document.getElementById('past-recommendations');
+        var pastList = document.getElementById('past-list');
+        var pastCount = document.getElementById('past-count');
+        if (!pastSection || !pastList) return;
+
+        var now = new Date();
+        var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        var moved = 0;
+
+        document
+          .querySelectorAll('section.folders > details.folder[data-date]')
+          .forEach(function (folder) {
+            var parts = folder.getAttribute('data-date').split('-');
+            if (parts.length !== 3) return;
+            var base = new Date(+parts[0], +parts[1] - 1, +parts[2]);
+            var diffDays = Math.floor((today - base) / 86400000);
+            if (diffDays > PAST_AFTER_DAYS) {
+              folder.removeAttribute('open');
+              var tag = folder.querySelector('.folder-head .tag');
+              if (tag) tag.textContent = '과거 추천';
+              pastList.appendChild(folder);
+              moved++;
+            }
+          });
+
+        if (moved > 0) {
+          pastSection.hidden = false;
+          if (pastCount) {
+            pastCount.textContent = '테마 ' + moved + '개 · 한 달 지난 추천 모아보기';
+          }
+        }
+
+        // 히어로 통계는 현재 노출 중인 테마/제품 수로 맞춘다.
+        var visible = document.querySelectorAll(
+          'section.folders > details.folder[data-date]'
+        );
+        var products = 0;
+        visible.forEach(function (folder) {
+          products += folder.querySelectorAll('.card').length;
+        });
+        var statThemes = document.getElementById('stat-themes');
+        var statProducts = document.getElementById('stat-products');
+        if (statThemes) statThemes.textContent = visible.length + '개';
+        if (statProducts) statProducts.textContent = products + '개';
+      })();
+    </script>
+  </body>
+</html>
