@@ -80,10 +80,13 @@
         background: var(--brown);
         color: #f5e6c8;
         text-align: center;
-        font-size: 16px;
+        font-size: 13px;
         font-weight: 600;
         letter-spacing: .01em;
-        padding: 8px 12px;
+        padding: 6px 12px;
+      }
+      @media (min-width: 721px) {
+        .disclosure { font-size: 16px; padding: 8px 12px; }
       }
 
       /* 헤더: 작은 프로필 + 제목 + 카톡 버튼 */
@@ -334,12 +337,13 @@
       footer { margin: 24px 0 0; }
       .footer-notes {
         margin: 0;
-        font-size: 15.5px;
+        font-size: 13px;
         color: var(--ink-3);
         text-align: center;
         line-height: 1.7;
         word-break: keep-all;
       }
+      @media (min-width: 721px) { .footer-notes { font-size: 15.5px; } }
 
       @media (prefers-reduced-motion: reduce) {
         * { transition: none !important; }
