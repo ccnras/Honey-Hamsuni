@@ -511,7 +511,7 @@
           </div>
           <p class="tagline">꿀딜만 골라 꿀통에 담아와요. <b>인터넷 최저가보다 확실히 쌀 때만</b> 올려요!</p>
           <div class="hero-bottom">
-            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">53개</b> · 역대급 <b id="stat-best">29개</b></span>
+            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">57개</b> · 역대급 <b id="stat-best">29개</b></span>
           </div>
           <div class="hero-cta">
             <p class="hero-cta-title">방에 들어와야 실시간 핫딜을 바로 보고 놓치지 않아요!</p>
@@ -537,10 +537,10 @@
 
         <div class="controls">
           <div class="grade-chips" id="grade-chips" role="group" aria-label="등급 필터">
-            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">53</span></button>
+            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">57</span></button>
             <button type="button" class="chip" data-filter="resale" aria-pressed="false">💸 리셀 가능 가격 <span class="chip-count">0</span></button>
             <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">29</span></button>
-            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">9</span></button>
+            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">13</span></button>
             <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">12</span></button>
             <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">💡 쟁여템 <span class="chip-count">1</span></button>
             <button type="button" class="chip" data-filter="coupon" aria-pressed="false">🎁 쿠폰딜 <span class="chip-count">0</span></button>
@@ -601,6 +601,10 @@
       // 정렬 토글로 할인율순으로 바꿀 수 있다. 리셀 가능 가격 섹션은 목록 아래에 있다.
       // posted(게시일)로부터 30일이 지난 딜은 기본 목록에서 숨고 '과거딜'에서만 보인다.
       var DEALS = [
+        { name: "오뚜기 열라면 120g, 10개", grade: "특가", sirens: "🔥🔥🔥", price: "5,530원", date: "12/21", posted: "2026-12-21", seq: 4, discount: 22, compare: "폴센트 최근 60일 평균가 대비 22% 저렴 · 60일 중 최저 배지 · 개당 553원 · 정상가 7,960원 · 쿠팡판매가 7,140원, 식품 가격할인쿠폰 1,610원 적용가", url: "https://link.coupang.com/a/jEeX1J2jSu", img: "57", icon: "🍜" },
+        { name: "오뚜기 흰밥, 210g, 12개", grade: "특가", sirens: "🔥🔥🔥", price: "8,400원", date: "12/21", posted: "2026-12-21", seq: 3, discount: 25, compare: "폴센트 최근 60일 평균가 대비 25% 저렴 · 60일 중 최저 배지 · 개당 700원 · 쿠팡판매가 12,000원, 식품 쿠폰 3,600원 적용가", url: "https://link.coupang.com/a/jEeSX35ozY", img: "56", icon: "🍚" },
+        { name: "미미네 오리지널 국물떡볶이 (밀떡) (냉동), 570g, 2개", grade: "특가", sirens: "🔥🔥🔥", price: "6,930원", date: "12/21", posted: "2026-12-21", seq: 2, discount: 35, compare: "폴센트 최근 60일 평균가 대비 35% 저렴 · 60일 중 최저 배지 · 타몰 동일 상품 15,490원 표시 · 쿠팡판매가 9,900원, 로켓프레시 쿠폰 2,970원 적용가", url: "https://link.coupang.com/a/jEeG972i3U", img: "55", icon: "🍲" },
+        { name: "부침명장 사옹원 한입 아삭김치전 (냉동), 510g, 1개", grade: "특가", sirens: "🔥🔥🔥", price: "3,860원", date: "12/21", posted: "2026-12-21", seq: 1, discount: 40, compare: "폴센트 최근 60일 평균가 대비 40% 저렴 · 60일 중 최저 배지 · 정상가 8,500원 · 쿠팡판매가 5,520원, 로켓프레시 쿠폰 1,660원 적용가", url: "https://link.coupang.com/a/jEfds0B3ls", img: "54", icon: "🥞" },
         { name: "사조프레시미트 미국산 돈목전지 간장 불고기 3kg×2박스(냉동)", grade: "특가", sirens: "🔥🔥🔥", price: "53,350원", date: "12/20", posted: "2026-12-20", seq: 10, discount: 47.6, compare: "3주 평균가 101,750원 대비 47.6% 저렴 · 총 6kg, 100g당 889원 · 관측최저 50,180원(역대최저 아님)", url: "https://link.coupang.com/a/jDwVODyzds", img: "53", icon: "🥩" },
         { name: "그로스팟 뭐든부착 초강력 투명 양면 접착패드 30P", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "5,000원", date: "12/20", posted: "2026-12-20", seq: 9, discount: 46.5, compare: "3주 평균가 9,342원 대비 46.5% 저렴 · 역대최저 · 개당 167원 · 정상가 6,500원", url: "https://link.coupang.com/a/jDwR9mGjim", img: "52", icon: "📎" },
         { name: "허니팟츠 원터치 싱크대 음식물거름망 거치대 옐로우 2개", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "5,010원", date: "12/20", posted: "2026-12-20", seq: 8, discount: 40, compare: "3주 평균가 8,354원 대비 40.0% 저렴 · 역대최저 · 개당 2,505원 · 정상가 30,000원", url: "https://link.coupang.com/a/jDwQYk3iF2", img: "51", icon: "🚰" },
