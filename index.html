@@ -515,7 +515,7 @@
           </div>
           <p class="tagline">꿀딜만 골라 꿀통에 담아와요. <b>인터넷 최저가보다 확실히 쌀 때만</b> 올려요!</p>
           <div class="hero-bottom">
-            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">60개</b> · 역대급 <b id="stat-best">30개</b></span>
+            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">61개</b> · 역대급 <b id="stat-best">30개</b></span>
           </div>
           <div class="hero-cta">
             <p class="hero-cta-title">방에 들어와야 실시간 핫딜을 바로 보고 놓치지 않아요!</p>
@@ -541,11 +541,11 @@
 
         <div class="controls">
           <div class="grade-chips" id="grade-chips" role="group" aria-label="등급 필터">
-            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">60</span></button>
+            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">61</span></button>
             <button type="button" class="chip" data-filter="resale" aria-pressed="false">💸 리셀 가능 가격 <span class="chip-count">0</span></button>
             <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">30</span></button>
             <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">14</span></button>
-            <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">13</span></button>
+            <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">14</span></button>
             <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">💡 쟁여템 <span class="chip-count">1</span></button>
             <button type="button" class="chip" data-filter="coupon" aria-pressed="false">🎁 쿠폰딜 <span class="chip-count">0</span></button>
             <button type="button" class="chip" data-filter="past" aria-pressed="false">과거딜 <span class="chip-count">0</span></button>
@@ -605,6 +605,7 @@
       // 정렬 토글로 할인율순으로 바꿀 수 있다. 리셀 가능 가격 섹션은 목록 아래에 있다.
       // posted(게시일)로부터 30일이 지난 딜은 기본 목록에서 숨고 '과거딜'에서만 보인다.
       var DEALS = [
+        { name: "세타필 모이스춰라이징 크림 550g, 1개", grade: "핫딜", sirens: "✅✅", price: "17,450원", date: "12/21", posted: "2026-12-21", seq: 8, discount: 11.5, compare: "다나와 11번가 최저가 16,720원+배송비 3,000원=19,720원 대비 11.5% 저렴 · 정상가 30,600원 · 와우회원가 · 로켓배송 · 무료배송 · 웰컴백 쿠폰 제외한 공개가 기준", url: "https://link.coupang.com/a/jEX4EnktAO", img: "61", icon: "🧴" },
         { name: "쿠첸 더 핏 슬림 전기압력밥솥 10인용, CRS-FSWD1040W, WHITE", grade: "핫딜", sirens: "✅✅", price: "132,050원", date: "12/21", posted: "2026-12-21", seq: 7, discount: 11.4, compare: "에누리 최저가 149,000원 대비 11.4% 저렴 · 정상가 229,000원 · 판매가 139,000원에서 쿠첸 다운로드쿠폰 5% 적용가 · 쿠폰은 상품 페이지 '쿠첸 다운로드쿠폰 행사'에서 발급(ID당 1일 1회), 12/21 23:59까지", url: "https://link.coupang.com/a/jEKVWrSuIe", img: "60", icon: "🍚" },
         { name: "센텔리안24 마데카크림 에이징 포커스 + 기미 토닝 앰플 세트, 1세트", grade: "특가", sirens: "🔥🔥🔥", price: "15,120원", date: "12/21", posted: "2026-12-21", seq: 6, discount: 29.3, compare: "롯데ON 최저가 21,400원(배송비 포함) 대비 29.3% 저렴 · 정상가 66,000원 · 공개 판매가 18,900원에서 와우회원 즉시할인 3,780원 적용한 와우가 · 과거 14,920원 기록이 있어 역대급은 아님 · 와우 즉시할인 12/22 06:59까지", url: "https://link.coupang.com/a/jEKX0vpWN2", img: "59", icon: "🧴" },
         { name: "리틀클라우드 엉금엉금 노래하는 아기 공룡 장난감, 그린, 1개", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "11,100원", date: "12/21", posted: "2026-12-21", seq: 5, discount: 44.2, compare: "네이버 최저가 19,900원 대비 44.2% 저렴 · 정상가 24,800원 · 공개 판매가 16,900원에서 와우회원 즉시할인 5,800원 적용한 와우가 · 와우 즉시할인 12/22 06:59까지", url: "https://link.coupang.com/a/jEKWSlh4LY", img: "58", icon: "🦕" },
