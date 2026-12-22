@@ -515,7 +515,7 @@
           </div>
           <p class="tagline">꿀딜만 골라 꿀통에 담아와요. <b>인터넷 최저가보다 확실히 쌀 때만</b> 올려요!</p>
           <div class="hero-bottom">
-            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">75개</b> · 역대급 <b id="stat-best">34개</b></span>
+            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">78개</b> · 역대급 <b id="stat-best">35개</b></span>
           </div>
           <div class="hero-cta">
             <p class="hero-cta-title">방에 들어와야 실시간 핫딜을 바로 보고 놓치지 않아요!</p>
@@ -541,11 +541,11 @@
 
         <div class="controls">
           <div class="grade-chips" id="grade-chips" role="group" aria-label="등급 필터">
-            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">75</span></button>
+            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">78</span></button>
             <button type="button" class="chip" data-filter="resale" aria-pressed="false">💸 리셀 가능 가격 <span class="chip-count">0</span></button>
-            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">34</span></button>
-            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">24</span></button>
-            <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">14</span></button>
+            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">35</span></button>
+            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">25</span></button>
+            <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">15</span></button>
             <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">💡 쟁여템 <span class="chip-count">1</span></button>
             <button type="button" class="chip" data-filter="coupon" aria-pressed="false">🎁 쿠폰딜 <span class="chip-count">0</span></button>
             <button type="button" class="chip" data-filter="past" aria-pressed="false">과거딜 <span class="chip-count">0</span></button>
@@ -605,6 +605,9 @@
       // 정렬 토글로 할인율순으로 바꿀 수 있다. 리셀 가능 가격 섹션은 목록 아래에 있다.
       // posted(게시일)로부터 30일이 지난 딜은 기본 목록에서 숨고 '과거딜'에서만 보인다.
       var DEALS = [
+        { name: "곰곰 광천 도시락김, 5g, 32개", grade: "핫딜", sirens: "✅✅", price: "9,490원", date: "12/22", posted: "2026-12-22", seq: 5, discount: 26.4, compare: "추적 역대최저 9,490원과 같은 가격 · 타몰 최저 15,390원 대비 38% 저렴 · 정상가 12,900원 · 할인 3,410원 (개당 약 297원) · 와우회원가 · 로켓배송 · 무료배송 · 12/23 06:59까지 와우 즉시할인", url: "https://link.coupang.com/a/jGqfgvtgxE", img: "78", icon: "🍱" },
+        { name: "카파 남녀공용 로베 디 카파 벤치 롱패딩", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "48,230원", date: "12/22", posted: "2026-12-22", seq: 4, discount: 32.4, compare: "추적 최저 71,370원 대비 32.4% 저렴 · 평균가 약 73,305원 대비 34.2% 저렴 · 정상가 159,000원 · 블랙 기준 48,230원 · 개인 추가쿠폰·카드할인 제외한 공개 판매가 · 로켓배송 무료배송(19,800원 이상) · 내일 12/23 도착 · 블랙 S/L/XL/2XL 48,230원, 네이비 110 43,400원부터 (블랙 M은 98,100원이라 제외)", url: "https://link.coupang.com/a/jGhYJpKyvA", img: "77", icon: "🧥" },
+        { name: "수아팜 그린나잇 코튼 긴팔 파자마 세트", grade: "특가", sirens: "🔥🔥🔥", price: "15,000원", date: "12/22", posted: "2026-12-22", seq: 3, discount: 45.7, compare: "60일 평균가 27,640원 대비 45.7% 저렴 · 역대최저 동일 · 정상가 51,600원 · 공개 판매가 · 로켓배송 · 내일 12/23 도착 · 와우 무료배송(비와우 19,800원 이상 무료배송) · 옵션 그린 80/85/90/95 · 단품은 비와우 무료배송 기준 미달이라 배송비가 붙을 수 있음", url: "https://link.coupang.com/a/jGgU5mmRkO", img: "76", icon: "🛌" },
         { name: "환타 파인애플, 350ml, 24개", grade: "특가", sirens: "🔥🔥🔥", price: "13,490원", date: "12/22", posted: "2026-12-22", seq: 2, discount: 21, compare: "폴센트 60일 평균가 대비 21% 저렴 · 타몰 최저가 미확인 · 정상가 23,500원 · 할인 10,010원 (개당 약 562원) · 공개가 16,460원에서 와우회원 즉시할인 2,970원 적용가 · 와우회원가 · 로켓배송 · 무료배송 · 내일 도착 · 개인 웰컴백 쿠폰가 제외", url: "https://link.coupang.com/a/jFTDPAa3GK", img: "75", icon: "🥤" },
         { name: "삼진어묵 꼬치사각 (냉동), 1.016kg, 1개", grade: "특가", sirens: "🔥🔥🔥", price: "10,480원", date: "12/22", posted: "2026-12-22", seq: 1, discount: 35, compare: "폴센트 60일 평균가 대비 35% 저렴 · 타몰 최저가 미확인 · 역대최저 미확인이라 역대급은 아님 · 정상가 12,980원 · 할인 2,500원 · 로켓프레시 · 오늘 도착 · 15,000원 이상 무료배송 · 개인 웰컴백 쿠폰가 제외", url: "https://link.coupang.com/a/jFTzZ47OjQ", img: "74", icon: "🍢" },
         { name: "곰곰 한돈 등뼈 (냉동), 2kg, 2개", grade: "특가", sirens: "🔥🔥🔥", price: "13,790원", date: "12/21", posted: "2026-12-21", seq: 15, discount: 22.6, compare: "로우차트 최근 3주 평균 17,810원 대비 22.6% 저렴 · 90일 중 4일만 이 가격 이하 · 정상가 18,620원 · 쿠팡판매가 13,790원 (100g당 345원 · 총 4kg) · 쿠폰 없이 판매가 자체 · 로켓프레시 와우회원 대상 · 15,000원 이상 무료배송", url: "https://link.coupang.com/a/jFg4LROcLY", img: "73", icon: "🥩" },
