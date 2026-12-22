@@ -515,7 +515,7 @@
           </div>
           <p class="tagline">꿀딜만 골라 꿀통에 담아와요. <b>인터넷 최저가보다 확실히 쌀 때만</b> 올려요!</p>
           <div class="hero-bottom">
-            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">67개</b> · 역대급 <b id="stat-best">34개</b></span>
+            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">75개</b> · 역대급 <b id="stat-best">34개</b></span>
           </div>
           <div class="hero-cta">
             <p class="hero-cta-title">방에 들어와야 실시간 핫딜을 바로 보고 놓치지 않아요!</p>
@@ -541,10 +541,10 @@
 
         <div class="controls">
           <div class="grade-chips" id="grade-chips" role="group" aria-label="등급 필터">
-            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">67</span></button>
+            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">75</span></button>
             <button type="button" class="chip" data-filter="resale" aria-pressed="false">💸 리셀 가능 가격 <span class="chip-count">0</span></button>
             <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">34</span></button>
-            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">16</span></button>
+            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">24</span></button>
             <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">14</span></button>
             <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">💡 쟁여템 <span class="chip-count">1</span></button>
             <button type="button" class="chip" data-filter="coupon" aria-pressed="false">🎁 쿠폰딜 <span class="chip-count">0</span></button>
@@ -605,6 +605,14 @@
       // 정렬 토글로 할인율순으로 바꿀 수 있다. 리셀 가능 가격 섹션은 목록 아래에 있다.
       // posted(게시일)로부터 30일이 지난 딜은 기본 목록에서 숨고 '과거딜'에서만 보인다.
       var DEALS = [
+        { name: "환타 파인애플, 350ml, 24개", grade: "특가", sirens: "🔥🔥🔥", price: "13,490원", date: "12/22", posted: "2026-12-22", seq: 2, discount: 21, compare: "폴센트 60일 평균가 대비 21% 저렴 · 타몰 최저가 미확인 · 정상가 23,500원 · 할인 10,010원 (개당 약 562원) · 공개가 16,460원에서 와우회원 즉시할인 2,970원 적용가 · 와우회원가 · 로켓배송 · 무료배송 · 내일 도착 · 개인 웰컴백 쿠폰가 제외", url: "https://link.coupang.com/a/jFTDPAa3GK", img: "75", icon: "🥤" },
+        { name: "삼진어묵 꼬치사각 (냉동), 1.016kg, 1개", grade: "특가", sirens: "🔥🔥🔥", price: "10,480원", date: "12/22", posted: "2026-12-22", seq: 1, discount: 35, compare: "폴센트 60일 평균가 대비 35% 저렴 · 타몰 최저가 미확인 · 역대최저 미확인이라 역대급은 아님 · 정상가 12,980원 · 할인 2,500원 · 로켓프레시 · 오늘 도착 · 15,000원 이상 무료배송 · 개인 웰컴백 쿠폰가 제외", url: "https://link.coupang.com/a/jFTzZ47OjQ", img: "74", icon: "🍢" },
+        { name: "곰곰 한돈 등뼈 (냉동), 2kg, 2개", grade: "특가", sirens: "🔥🔥🔥", price: "13,790원", date: "12/21", posted: "2026-12-21", seq: 15, discount: 22.6, compare: "로우차트 최근 3주 평균 17,810원 대비 22.6% 저렴 · 90일 중 4일만 이 가격 이하 · 정상가 18,620원 · 쿠팡판매가 13,790원 (100g당 345원 · 총 4kg) · 쿠폰 없이 판매가 자체 · 로켓프레시 와우회원 대상 · 15,000원 이상 무료배송", url: "https://link.coupang.com/a/jFg4LROcLY", img: "73", icon: "🥩" },
+        { name: "헤트라스 프리미엄 대용량 디퓨저, 블랙체리, 500ml, 2개", grade: "특가", sirens: "🔥🔥🔥", price: "13,800원", date: "12/21", posted: "2026-12-21", seq: 14, discount: 20.3, compare: "로우차트 최근 3주 평균 17,304원 대비 20.3% 저렴 · 관측 역대최저가 · 다나와 타몰 최저 21,960원 대비 37.2% 저렴 · 정상가 18,800원 · 할인 5,000원 (1개당 6,900원) · 가구/홈데코 가격할인쿠폰 5,000원 적용가(누구나 발급) · 로켓배송 19,800원 이상 무료배송", url: "https://link.coupang.com/a/jFg2JeK2Tc", img: "72", icon: "🕯️" },
+        { name: "오뚜기 진라면 순한맛 120g, 15개", grade: "특가", sirens: "🔥🔥🔥", price: "6,930원", date: "12/21", posted: "2026-12-21", seq: 13, discount: 25.5, compare: "로우차트 최근 3주 평균 9,306원 대비 25.5% 저렴 · 관측 역대최저가 · 정상가 9,900원 · 할인 2,970원 (개당 462원) · 식품 가격할인쿠폰 2,970원 적용가(누구나 발급) · 로켓배송 19,800원 이상 무료배송", url: "https://link.coupang.com/a/jFgWiEGbT2", img: "71", icon: "🍜" },
+        { name: "오뚜기 진라면 매운맛 120g, 5개", grade: "특가", sirens: "🔥🔥🔥", price: "2,760원", date: "12/21", posted: "2026-12-21", seq: 12, discount: 29.1, compare: "로우차트 최근 3주 평균 3,893원 대비 29.1% 저렴 · 관측 역대최저가 · 정상가 3,950원 · 할인 1,190원 (개당 552원) · 식품 가격할인쿠폰 1,190원 적용가(누구나 발급, 2027-01-21까지) · 와우가 아님 · 로켓배송 19,800원 이상 무료배송", url: "https://link.coupang.com/a/jFgULkitwG", img: "70", icon: "🍜" },
+        { name: "서울우유, 1.8L, 2개", grade: "특가", sirens: "🔥🔥🔥", price: "8,370원", date: "12/21", posted: "2026-12-21", seq: 11, discount: 28.9, compare: "로우차트 최근 3주 평균 11,770원 대비 28.9% 저렴 · 90일 중 2일만 이 가격 이하 · 정상가 11,940원 · 할인 3,570원 (100ml당 233원) · 로켓프레시 가격할인쿠폰 3,570원 적용가(누구나 발급) · 로켓프레시 와우회원 대상 · 15,000원 이상 무료배송", url: "https://link.coupang.com/a/jFg60iYWIu", img: "69", icon: "🥛" },
+        { name: "서울우유 1급A우유, 3L, 1개", grade: "특가", sirens: "🔥🔥🔥", price: "6,910원", date: "12/21", posted: "2026-12-21", seq: 10, discount: 27, compare: "로우차트 최근 3주 평균 9,462원 대비 27.0% 저렴 · 90일 중 3일만 이 가격 이하 · 정상가 9,590원 · 할인 2,680원 (100ml당 230원) · 로켓프레시 가격할인쿠폰 2,680원 적용가(누구나 발급) · 로켓프레시 와우회원 대상 · 15,000원 이상 무료배송", url: "https://link.coupang.com/a/jFgS7LrJXU", img: "68", icon: "🥛" },
         { name: "복음자리 딸기잼, 500g, 2개", grade: "역대급", sirens: "🚨🚨🚨🚨", price: "10,330원", date: "12/21", posted: "2026-12-21", seq: 9, discount: 31.5, compare: "다나와 동일구성 배송포함 최저 15,080원 대비 31.5% 저렴 · 개당 5,165원 (100g당 1,033원) · 정상가 17,960원 · 쿠폰 전 공개가 14,070원 · 로켓와우회원 식품 가격할인쿠폰 3,740원 적용가 · 로켓배송 · 개인 웰컴백 쿠폰가 제외", url: "https://link.coupang.com/a/jE1UkfNV7I", img: "62", icon: "🍓" },
         { name: "세타필 모이스춰라이징 크림 550g, 1개", grade: "핫딜", sirens: "✅✅", price: "17,450원", date: "12/21", posted: "2026-12-21", seq: 8, discount: 11.5, compare: "다나와 11번가 최저가 16,720원+배송비 3,000원=19,720원 대비 11.5% 저렴 · 정상가 30,600원 · 와우회원가 · 로켓배송 · 무료배송 · 웰컴백 쿠폰 제외한 공개가 기준", url: "https://link.coupang.com/a/jEX4EnktAO", img: "61", icon: "🧴" },
         { name: "쿠첸 더 핏 슬림 전기압력밥솥 10인용, CRS-FSWD1040W, WHITE", grade: "핫딜", sirens: "✅✅", price: "132,050원", date: "12/21", posted: "2026-12-21", seq: 7, discount: 11.4, compare: "에누리 최저가 149,000원 대비 11.4% 저렴 · 정상가 229,000원 · 판매가 139,000원에서 쿠첸 다운로드쿠폰 5% 적용가 · 쿠폰은 상품 페이지 '쿠첸 다운로드쿠폰 행사'에서 발급(ID당 1일 1회), 12/21 23:59까지", url: "https://link.coupang.com/a/jEKVWrSuIe", img: "60", icon: "🍚" },
