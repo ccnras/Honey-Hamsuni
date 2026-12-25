@@ -515,7 +515,7 @@
           </div>
           <p class="tagline">꿀딜만 골라 꿀통에 담아와요. <b>인터넷 최저가보다 확실히 쌀 때만</b> 올려요!</p>
           <div class="hero-bottom">
-            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">155개</b> · 역대급 <b id="stat-best">62개</b></span>
+            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">168개</b> · 역대급 <b id="stat-best">69개</b></span>
           </div>
           <div class="hero-cta">
             <p class="hero-cta-title">방에 들어와야 실시간 핫딜을 바로 보고 놓치지 않아요!</p>
@@ -541,11 +541,11 @@
 
         <div class="controls">
           <div class="grade-chips" id="grade-chips" role="group" aria-label="등급 필터">
-            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">155</span></button>
+            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">168</span></button>
             <button type="button" class="chip" data-filter="resale" aria-pressed="false">💸 리셀 가능 가격 <span class="chip-count">0</span></button>
-            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">62</span></button>
-            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">69</span></button>
-            <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">21</span></button>
+            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">69</span></button>
+            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">74</span></button>
+            <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">22</span></button>
             <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">💡 쟁여템 <span class="chip-count">1</span></button>
             <button type="button" class="chip" data-filter="coupon" aria-pressed="false">🎁 쿠폰딜 <span class="chip-count">0</span></button>
             <button type="button" class="chip" data-filter="past" aria-pressed="false">과거딜 <span class="chip-count">0</span></button>
@@ -605,6 +605,10 @@
       // 정렬 토글로 할인율순으로 바꿀 수 있다. 리셀 가능 가격 섹션은 목록 아래에 있다.
       // posted(게시일)로부터 30일이 지난 딜은 기본 목록에서 숨고 '과거딜'에서만 보인다.
       var DEALS = [
+        {"name": "탐사 베이킹소다 함유 주방세제 비누, 100g, 5개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "6,140원", "date": "12/24", "posted": "2026-12-24", "seq": 22, "discount": 56.6, "compare": "정상가 14,150원 · 관측 역대최저 7,700원보다 20.3% 저렴해 역대급(역대최저 하회), 폴센트 60일 평균 대비 -49% · 쿠폰 전 공개가 기준(개인 웰컴백 쿠폰 제외)·로켓배송(19,800원 이상 무료배송) · 옵션 100g, 5개 선택하세요", "url": "https://link.coupang.com/a/jJXq1A5FOC", "img": "168", "imgUrl": "assets/products/168.jpg", "icon": "🧽"},
+        {"name": "크리스마스 선물 24종 팔찌 어드벤트 캘린더 랜덤 선물 세트 DIY 만들기, HK885, 1세트", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "9,900원", "date": "12/24", "posted": "2026-12-24", "seq": 21, "discount": 33.6, "compare": "정상가 14,900원 · 관측 역대최저 11,900원보다 -16.8% 저렴해 역대급(조건A), 폴센트 60일 평균 22,313원 대비 -55.6% · 쿠폰 전 공개가 기준(개인 웰컴백 쿠폰 제외)·판매자로켓(19,800원 이상 무료배송 조건 병기) · 옵션 HK885, 1세트 선택하세요", "url": "https://link.coupang.com/a/jJVPsGBB9M", "img": "167", "imgUrl": "assets/products/167.jpg", "icon": "🎁"},
+        {"name": "스파오키즈 아동용 절개 와이드 스웨트팬츠 C", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "14,900원", "date": "12/24", "posted": "2026-12-24", "seq": 20, "discount": 42.5, "compare": "정상가 25,900원 · 관측 역대최저 20,200원보다 -26.2% 저렴해 역대급(조건A), 폴센트 60일 평균 22,931원 대비 -35.0% · 쿠폰 전 공개가 기준(개인 웰컴백 쿠폰 제외)·로켓배송 무료배송 · 옵션 19 Black 120 / AC Melange Gray 120 선택하세요 (그레이 130 일시품절)", "url": "https://link.coupang.com/a/jJVOEOA6g0", "img": "166", "imgUrl": "assets/products/166.jpg", "icon": "👖"},
+        {"name": "센텔리안24 마데카 파워 부스팅 포뮬러 어드밴스드 크림, 50ml, 2개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "11,530원", "date": "12/24", "posted": "2026-12-24", "seq": 19, "discount": null, "compare": "정상가 미표시 · 이전 최저 약 13,900원보다 쌈(역대급), 에누리 동일구성 배송포함 최저 15,110원 대비 -23.7% · 쿠폰 전 공개가 기준(일부 고객 웰컴백 쿠폰 적용가 0원 제외)·로켓배송 · 옵션 50ml 2개 선택하세요", "url": "https://link.coupang.com/a/jJTWpnSplk", "img": "165", "imgUrl": "assets/products/165.jpg", "icon": "🧴"},
         {"name": "요리락 양념 소불고기 (냉장), 1kg, 1개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "14,900원", "date": "12/24", "posted": "2026-12-24", "seq": 18, "discount": 46.6, "compare": "정상가 27,900원 · 네이버 타몰 최저 23,900원(배송비 포함) 대비 -37.7%, 폴센트 60일 평균 19,595원 대비 -24.0%로 역대급(최저가 대비 30% 이상 조건) · 쿠폰 전 공개가 기준(와우회원 즉시할인 시 13,900원, 와우 가입 쿠폰가 제외), 로켓프레시 15,000원 이상 무료배송 · 옵션 1kg, 1개 선택하세요", "url": "https://link.coupang.com/a/jJKFPZWetg", "img": "164", "imgUrl": "assets/products/164.jpg", "icon": "🥩"},
         {"name": "시티브리즈 여성용 CTH3 울 에센셜 라운드넥 니트 CTH3KT94, NAVY, M", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "39,900원", "date": "12/24", "posted": "2026-12-24", "seq": 17, "discount": 63.7, "compare": "정상가 109,900원 · 무신사 동일 상품 쿠폰가 70,860원 대비 -43.7%, 바이찬스 이전 최저 44,710원 하회로 역대급 · 로켓배송 무료배송, 쿠폰 전 공개가 기준(일부 고객 쿠폰 적용가 제외) · 옵션 NAVY M 선택하세요(BEIGE M·NAVY S·CHARCOAL S 동일가)", "url": "https://link.coupang.com/a/jJIwULX6w8", "img": "163", "imgUrl": "assets/products/163.jpg", "icon": "🧶"},
         {"name": "덴티포레 부드러운 이중 미세모 칫솔 21개입, 1세트", "grade": "특가", "sirens": "🔥🔥🔥", "price": "6,900원", "date": "12/24", "posted": "2026-12-24", "seq": 16, "discount": 82.8, "compare": "정상가 40,000원 · 로우차트 3주 평균 8,740원 대비 -21.1%, 관측 역대최저 동가라 역대급 제외 · 선착순쿠폰 1,000원(~12/25, 5,000원 이상) 적용가, 쿠폰 전 7,900원, 로켓배송(와우 무료배송·일반 19,800원 이상 무료배송), 개인 웰컴백 쿠폰 제외 · 옵션 21개입, 1세트 선택하세요", "url": "https://link.coupang.com/a/jJFBZIhd6G", "img": "162", "imgUrl": "assets/products/162.jpg", "icon": "🪥"},
