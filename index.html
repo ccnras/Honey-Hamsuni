@@ -425,6 +425,23 @@
       }
       .card-compare--none { color: var(--ink-3); }
       .card-compare .hl { color: var(--red); font-weight: 800; }
+      /* 다른 제휴(카카오 선물하기 큐레이터 등) 대가성 고지는 카드 안에 링크와 함께 표시 */
+      .card-disclosure {
+        margin: 2px 0 0;
+        padding: 5px 6px;
+        border-radius: 8px;
+        background: var(--honey-soft);
+        color: var(--ink-2);
+        font-size: 10.5px; line-height: 1.4;
+        word-break: keep-all;
+      }
+      .card-disclosure .card-link {
+        display: block;
+        font-weight: 800; color: var(--honey-deep);
+        word-break: break-all;
+      }
+      .card-disclosure .card-disclosure-text { display: block; margin-top: 2px; }
+      @media (min-width: 721px) { .card-disclosure { font-size: 11px; } }
       .card-price-row {
         margin-top: auto;
         display: flex; align-items: center; gap: 4px; flex-wrap: wrap;
@@ -515,7 +532,7 @@
           </div>
           <p class="tagline">꿀딜만 골라 꿀통에 담아와요. <b>인터넷 최저가보다 확실히 쌀 때만</b> 올려요!</p>
           <div class="hero-bottom">
-            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">255개</b> · 역대급 <b id="stat-best">123개</b></span>
+            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">256개</b> · 역대급 <b id="stat-best">123개</b></span>
           </div>
           <div class="hero-cta">
             <p class="hero-cta-title">방에 들어와야 실시간 핫딜을 바로 보고 놓치지 않아요!</p>
@@ -541,12 +558,12 @@
 
         <div class="controls">
           <div class="grade-chips" id="grade-chips" role="group" aria-label="등급 필터">
-            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">255</span></button>
+            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">256</span></button>
             <button type="button" class="chip" data-filter="resale" aria-pressed="false">💸 리셀 가능 가격 <span class="chip-count">0</span></button>
             <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">123</span></button>
             <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">104</span></button>
             <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">25</span></button>
-            <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">💡 쟁여템 <span class="chip-count">1</span></button>
+            <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">💡 쟁여템 <span class="chip-count">2</span></button>
             <button type="button" class="chip" data-filter="coupon" aria-pressed="false">🎁 쿠폰딜 <span class="chip-count">0</span></button>
             <button type="button" class="chip" data-filter="past" aria-pressed="false">과거딜 <span class="chip-count">0</span></button>
           </div>
@@ -605,6 +622,7 @@
       // 정렬 토글로 할인율순으로 바꿀 수 있다. 리셀 가능 가격 섹션은 목록 아래에 있다.
       // posted(게시일)로부터 30일이 지난 딜은 기본 목록에서 숨고 '과거딜'에서만 보인다.
       var DEALS = [
+        {"name": "수플린 제주 타이벡 감귤 5KG (로얄과/11brix이상)", "grade": "쟁여템", "sirens": "💡", "price": "20,900원", "date": "12/27", "posted": "2026-12-27", "seq": 15, "discount": null, "compare": "정상가 실페이지 미확인 · 카카오 선물하기 판매가 20,900원, 최대혜택가 18,810원 · 카카오 선물하기 큐레이터 링크 · 5KG 로얄과/11brix이상 · 텔레그램 No.324", "url": "https://gift-link.kakao.com/c/SuKh7jkL", "img": "256", "imgUrl": "assets/products/256.jpg", "icon": "🍊", "platform": "카카오 선물하기", "disclosure": "이 포스팅은 카카오톡 선물하기 큐레이터 활동의 일환으로, 링크를 통한 구매 발생 시 일정액의 수수료를 제공받습니다.", "linkLabel": "https://gift-link.kakao.com/c/SuKh7jkL"},
         {"name": "귀여움 미니 인형 키링 세트 인형뽑기 미니 인형 50개세트, 50개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "14,000원", "date": "12/27", "posted": "2026-12-27", "seq": 14, "discount": 48.0, "compare": "정상가 26,900원(로우차트 표시 정가) · 타몰 최저 19,490원(G마켓, 쿠폰가·무료배송) 대비 28.2% 저렴, 관측 역대 최저 14,000원 신규 경신(역대최저 경신) · 판매자로켓 · 역대급최저가·구매타이밍 배지 · 50개 랜덤 발송", "url": "https://link.coupang.com/a/jOFeDScti0", "img": "255", "imgUrl": "assets/products/255.jpg", "icon": "🧸"},
         {"name": "타이거 진공 단열 보틀 MMJ-S048WJ, 펄 화이트, 480ml, 1개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "17,290원", "date": "12/27", "posted": "2026-12-27", "seq": 13, "discount": 53.9, "compare": "정상가 37,475원(11번가 배송포함 35,350원·쿠팡 국내 판매자 39,600원 평균, 다나와) · 타몰 최저 35,350원(11번가, 배송 포함) 대비 51.1% 저렴(역대급 조건B, 최저가 대비 30% 이상), 폴센트 60일 평균 24,132원 대비 28.4% 저렴 · 60일 최저=현재 · 로켓직구 · 역대급최저가·구매타이밍 배지 · 실페이지 미확인(403) · 옵션 펄 화이트, 480ml, 1개", "url": "https://link.coupang.com/a/jOwHEU7XBQ", "img": "254", "imgUrl": "assets/products/254.jpg", "icon": "🥤"},
         {"name": "조인 동물복지 인증 유정반숙란 500g, 10구, 1개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "5,230원", "date": "12/27", "posted": "2026-12-27", "seq": 12, "discount": 25.1, "compare": "정상가 6,980원(로우차트 표시 정가 기준) · 타몰 최저 5,490원(컬리 20구 10,980원의 10구 환산) 대비 4.7% 저렴, 폴센트 평균 6,954원 대비 24.8% 저렴 · 60일 최저=현재 역대최저 경신 · 로켓프레시(새벽배송) · 최소주문 15,000원(1개 단독 주문 시 금액 미달) · 역대급최저가·구매타이밍 배지 · 실페이지 미확인(403) · 옵션 10구, 1개 5,230원(1구당 523원)", "url": "https://link.coupang.com/a/jOsmgAFu9c", "img": "253", "imgUrl": "assets/products/253.jpg", "icon": "🥚"},
@@ -888,8 +906,15 @@
           ? '<span class="discount">-' + deal.discount + '%</span>'
           : "";
         var displayName = deal.name.indexOf("[광고]") === 0 ? deal.name : "[광고]" + deal.name;
+        var venue = deal.platform || "쿠팡";
+        var disclosure = deal.disclosure
+          ? '<div class="card-disclosure">' +
+              '<span class="card-link">📦바로가기: ' + (deal.linkLabel || deal.url) + "</span>" +
+              '<span class="card-disclosure-text">' + deal.disclosure + "</span>" +
+            "</div>"
+          : "";
         return (
-          '<a class="card" href="' + deal.url + '" target="_blank" rel="noopener noreferrer sponsored" aria-label="' + deal.name + ' 쿠팡에서 보기">' +
+          '<a class="card" href="' + deal.url + '" target="_blank" rel="noopener noreferrer sponsored" aria-label="' + deal.name + ' ' + venue + '에서 보기">' +
             '<div class="card-thumb-wrap" aria-hidden="true">' +
               '<span>' + (deal.icon || "🍯") + "</span>" +
               '<img class="card-thumb" src="' + (deal.imgUrl || ('assets/products/' + deal.img + '.jpg')) + '" alt="" loading="lazy" width="240" height="240" onerror="this.remove()" />' +
@@ -901,6 +926,7 @@
               "</div>" +
               '<h3 class="card-name">' + displayName + "</h3>" +
               compare +
+              disclosure +
               '<div class="card-price-row">' + discount +
                 '<span class="deal-btn"><span class="price">' + deal.price + "</span>" +
                   '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>' +
