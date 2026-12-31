@@ -532,7 +532,7 @@
           </div>
           <p class="tagline">꿀딜만 골라 꿀통에 담아와요. <b>인터넷 최저가보다 확실히 쌀 때만</b> 올려요!</p>
           <div class="hero-bottom">
-            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">290개</b> · 역대급 <b id="stat-best">150개</b></span>
+            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">302개</b> · 역대급 <b id="stat-best">159개</b></span>
           </div>
           <div class="hero-cta">
             <p class="hero-cta-title">방에 들어와야 실시간 핫딜을 바로 보고 놓치지 않아요!</p>
@@ -558,11 +558,11 @@
 
         <div class="controls">
           <div class="grade-chips" id="grade-chips" role="group" aria-label="등급 필터">
-            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">290</span></button>
+            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">302</span></button>
             <button type="button" class="chip" data-filter="resale" aria-pressed="false">💸 리셀 가능 가격 <span class="chip-count">0</span></button>
-            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">150</span></button>
-            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">110</span></button>
-            <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">26</span></button>
+            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">159</span></button>
+            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">112</span></button>
+            <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">27</span></button>
             <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">💡 쟁여템 <span class="chip-count">2</span></button>
             <button type="button" class="chip" data-filter="coupon" aria-pressed="false">🎁 쿠폰딜 <span class="chip-count">0</span></button>
             <button type="button" class="chip" data-filter="past" aria-pressed="false">과거딜 <span class="chip-count">0</span></button>
@@ -623,6 +623,15 @@
       // posted(게시일)로부터 30일이 지난 딜은 기본 목록에서 숨고 '과거딜'에서만 보인다.
       var DEALS = [
         {"name": "수플린 제주 타이벡 감귤 5KG (로얄과/11brix이상)", "grade": "쟁여템", "sirens": "💡", "price": "20,900원", "date": "12/27", "posted": "2026-12-27", "seq": 15, "discount": null, "compare": "정상가 실페이지 미확인 · 카카오 선물하기 판매가 20,900원, 최대혜택가 18,810원 · 카카오 선물하기 큐레이터 링크 · 5KG 로얄과/11brix이상 · 텔레그램 No.324", "url": "https://gift-link.kakao.com/c/SuKh7jkL", "img": "256", "imgUrl": "assets/products/256.jpg", "icon": "🍊", "platform": "카카오 선물하기", "disclosure": "이 포스팅은 카카오톡 선물하기 큐레이터 활동의 일환으로, 링크를 통한 구매 발생 시 일정액의 수수료를 제공받습니다.", "linkLabel": "https://gift-link.kakao.com/c/SuKh7jkL"},
+        {"name": "셀리맥스 어성초 BHA 지우개 필링 패드 125ml, 60매입, 1개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "8,010원", "date": "12/31", "posted": "2026-12-31", "seq": 3, "discount": 52.9, "compare": "정상가 17,000원(컬리 표시 소비자가 기준) · 다나와 타몰 최저 12,270원 대비 34.7% 저렴(역대급 조건B, 로우차트 관측 역대최저 8,000원 병기) · 로켓배송·와우회원가(일반 9,000원)", "url": "https://link.coupang.com/a/jUWRcQoivA", "img": "302", "imgUrl": "assets/products/302.jpg", "icon": "🧴"},
+        {"name": "신세계푸드 호텔컬렉션 에센셜 우차돌 짬뽕탕 (냉동), 450g, 6개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "22,830원", "date": "12/31", "posted": "2026-12-31", "seq": 2, "discount": 52.3, "compare": "정상가 47,880원(컬리 정상가 기준) · 관측 역대최저 23,410원보다 쌈, 타몰 최저 25,800원 대비 11.5% 저렴 · 로켓프레시 · 와우회원가(일반 28,830원) · 옵션 450g, 6개", "url": "https://link.coupang.com/a/jUPMPSG2oK", "img": "301", "imgUrl": "assets/products/301.jpg", "icon": "🍲"},
+        {"name": "곰도리 케어플러스 아랫배 슬림 온열패치 20p, 2개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "11,040원", "date": "12/31", "posted": "2026-12-31", "seq": 1, "discount": 30.8, "compare": "정상가 15,960원(공식 스토어 기존가 기준) · 관측 역대최저 11,180원보다 쌈, 타몰 최저 13,600원 대비 18.8% 저렴 · 로켓배송 · 와우회원가(일반 13,980원) · 12/31 골드박스 · 옵션 20p, 2개", "url": "https://link.coupang.com/a/jUPIKbz0wu", "img": "300", "imgUrl": "assets/products/300.jpg", "icon": "🩹"},
+        {"name": "휘슬러 인덕션 카타니아 프라이팬, 24cm, 1개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "49,900원", "date": "12/30", "posted": "2026-12-30", "seq": 13, "discount": 74.3, "compare": "정상가 194,000원 · 타몰 최저 85,330원 대비 41.5% 저렴 · 관측 역대최저 51,000원 하회 · 로켓배송 · 와우회원가(일반 68,470원) · 골드박스 12월 30일 23:59 종료", "url": "https://link.coupang.com/a/jUfTr1SvaC", "img": "299", "imgUrl": "assets/products/299.jpg", "icon": "🍳"},
+        {"name": "노리밥 강아지 노즈워크에는 간식, 혼합맛(초유/치즈), 300g, 2개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "9,460원", "date": "12/30", "posted": "2026-12-30", "seq": 12, "discount": 40.1, "compare": "정상가 15,800원(펫프렌즈 정가 기준) · 관측 역대최저 10,300원(로우차트)보다 8.2% 저렴 · 타몰 최저 11,850원(펫프렌즈) 대비 20.2% 저렴 · 로켓배송 · 와우회원가(일반 10,890원)", "url": "https://link.coupang.com/a/jUcVp5sRI4", "img": "298", "imgUrl": "assets/products/298.jpg", "icon": "🐶"},
+        {"name": "클럭 스트레칭 마사지기 클래식, MT-101, 혼합색상", "grade": "핫딜", "sirens": "✅✅", "price": "174,510원", "date": "12/30", "posted": "2026-12-30", "seq": 11, "discount": 12.5, "compare": "정상가 199,500원(쇼핑하우 타몰 기준가) · 타몰 최저 199,500원 대비 12.5% 저렴 · 최근 60일 평균 216,793원 대비 19.5% 저렴 · 로켓배송 · 와우회원가(일반 193,900원)", "url": "https://link.coupang.com/a/jTYIB8PenY", "img": "297", "imgUrl": "assets/products/297.jpg", "icon": "💆"},
+        {"name": "[색상선택형] 삼성전자 비스포크 298L 프리스탠딩 일반형 메탈 2도어 냉장고 방문설치, 코타 화이트, 코타 차콜, RT31CB5624C3", "grade": "특가", "sirens": "🔥🔥🔥", "price": "458,450원", "date": "12/30", "posted": "2026-12-30", "seq": 10, "discount": 18.5, "compare": "정상가 562,530원(쇼핑하우·현대Hmall 타몰 기준가) · 타몰 최저 562,530원 대비 18.5% 저렴 · 최근 60일 평균 602,534원 대비 23.9% 저렴 · 로켓설치 · 와우회원가(일반 539,750원) · 오늘만 이 가격 · 옵션 코타 화이트/코타 차콜 색상 선택 필요", "url": "https://link.coupang.com/a/jTYHIo82rk", "img": "296", "imgUrl": "assets/products/296.jpg", "icon": "🧊"},
+        {"name": "듀이트리 하이 아미노 올 클렌징 밀크 본품 200ml + 리필 200ml, 1세트", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "10,560원", "date": "12/30", "posted": "2026-12-30", "seq": 9, "discount": 46.5, "compare": "정상가 19,720원 · 타몰 최저(17,980원) 대비 41.3% 저렴 · 60일 평균(15,599원) 대비 32.3% 저렴 · 로켓배송 · 와우회원가(일반 11,120원)", "url": "https://link.coupang.com/a/jTUlcqOTy8", "img": "295", "imgUrl": "assets/products/295.jpg", "icon": "🧴"},
+        {"name": "오스람 엘이디 스틱 램프 10W, 백색, 5개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "10,690원", "date": "12/30", "posted": "2026-12-30", "seq": 8, "discount": 50.5, "compare": "정상가 21,610원(다나와·에누리 타몰 기준가) · 타몰 최저 21,610원 대비 50.5% 저렴 · 60일 평균 15,721원 대비 32.0% 저렴 · 역대최저 경신 · 로켓배송 · 와우회원가(일반 11,500원)", "url": "https://link.coupang.com/a/jTP7ssRHtA", "img": "294", "imgUrl": "assets/products/294.jpg", "icon": "💡"},
         {"name": "해피홈 퍼퓸 파워캡슐 베이비파우더, 30개입, 4개", "grade": "특가", "sirens": "🔥🔥🔥", "price": "43,210원", "date": "12/30", "posted": "2026-12-30", "seq": 7, "discount": 31.3, "compare": "정상가 62,900원 · 타몰 최저(62,900원) 대비 31.3% 저렴 · 60일 평균(52,735원) 대비 18.1% 저렴 · 로켓배송 · 와우회원가(일반 44,550원)", "url": "https://link.coupang.com/a/jTAmlJAfh6", "img": "293", "imgUrl": "assets/products/293.jpg", "icon": "🧺"},
         {"name": "러븀 위치하젤 히알루론산 약산성 토너, 300ml, 2개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "28,630원", "date": "12/30", "posted": "2026-12-30", "seq": 6, "discount": 46.8, "compare": "정상가 53,800원 · 타몰 최저(40,400원) 대비 29.1% 저렴 · 60일 평균(33,777원) 대비 15.2% 저렴 · 로켓배송 · 와우회원가(일반 31,820원)", "url": "https://link.coupang.com/a/jTAj0zeJnE", "img": "292", "imgUrl": "assets/products/292.jpg", "icon": "🧴"},
         {"name": "라뽐므 노르빅 극세사 스트라이프 겨울 차렵이불, K, 애쉬그레이", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "52,410원", "date": "12/30", "posted": "2026-12-30", "seq": 5, "discount": 75.0, "compare": "정상가 209,700원 · 타몰 동일 상품 미등록 · 60일 평균(61,161원) 대비 14.3% 저렴 · 로켓배송 · 와우회원가(일반 61,660원)", "url": "https://link.coupang.com/a/jTn1QGpucS", "img": "291", "imgUrl": "assets/products/291.jpg", "icon": "🛏️"},
