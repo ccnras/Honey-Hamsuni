@@ -532,7 +532,7 @@
           </div>
           <p class="tagline">꿀딜만 골라 꿀통에 담아와요. <b>인터넷 최저가보다 확실히 쌀 때만</b> 올려요!</p>
           <div class="hero-bottom">
-            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">309개</b> · 역대급 <b id="stat-best">165개</b></span>
+            <span class="hero-stats">애매한 딜은 안 올려요 · 전체 <b id="stat-total">321개</b> · 역대급 <b id="stat-best">174개</b></span>
           </div>
           <div class="hero-cta">
             <p class="hero-cta-title">방에 들어와야 실시간 핫딜을 바로 보고 놓치지 않아요!</p>
@@ -558,10 +558,10 @@
 
         <div class="controls">
           <div class="grade-chips" id="grade-chips" role="group" aria-label="등급 필터">
-            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">309</span></button>
+            <button type="button" class="chip active" data-filter="all" aria-pressed="true">전체 <span class="chip-count">321</span></button>
             <button type="button" class="chip" data-filter="resale" aria-pressed="false">💸 리셀 가능 가격 <span class="chip-count">0</span></button>
-            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">165</span></button>
-            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">113</span></button>
+            <button type="button" class="chip" data-filter="역대급" aria-pressed="false">🚨 역대급 <span class="chip-count">174</span></button>
+            <button type="button" class="chip" data-filter="특가" aria-pressed="false">🔥 특가 <span class="chip-count">116</span></button>
             <button type="button" class="chip" data-filter="핫딜" aria-pressed="false">✅ 핫딜 <span class="chip-count">27</span></button>
             <button type="button" class="chip" data-filter="쟁여템" aria-pressed="false">💡 쟁여템 <span class="chip-count">2</span></button>
             <button type="button" class="chip" data-filter="coupon" aria-pressed="false">🎁 쿠폰딜 <span class="chip-count">0</span></button>
@@ -623,6 +623,12 @@
       // posted(게시일)로부터 30일이 지난 딜은 기본 목록에서 숨고 '과거딜'에서만 보인다.
       var DEALS = [
         {"name": "수플린 제주 타이벡 감귤 5KG (로얄과/11brix이상)", "grade": "쟁여템", "sirens": "💡", "price": "20,900원", "date": "12/27", "posted": "2026-12-27", "seq": 15, "discount": null, "compare": "정상가 실페이지 미확인 · 카카오 선물하기 판매가 20,900원, 최대혜택가 18,810원 · 카카오 선물하기 큐레이터 링크 · 5KG 로얄과/11brix이상 · 텔레그램 No.324", "url": "https://gift-link.kakao.com/c/SuKh7jkL", "img": "256", "imgUrl": "assets/products/256.jpg", "icon": "🍊", "platform": "카카오 선물하기", "disclosure": "이 포스팅은 카카오톡 선물하기 큐레이터 활동의 일환으로, 링크를 통한 구매 발생 시 일정액의 수수료를 제공받습니다.", "linkLabel": "https://gift-link.kakao.com/c/SuKh7jkL"},
+        {"name": "페피테일 반려동물 참 포스트 플러스 영양제 연어 15p, 10g, 장건강/유산균, 1개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "12,510원", "date": "1/1", "posted": "2027-01-01", "seq": 16, "discount": 35.5, "compare": "정상가 19,400원(페피테일 공식몰 기준) · 타몰 최저 19,400원(공식몰·어바웃펫·펫프렌즈) 대비 35.5% 저렴 · 관측 역대최저 12,780원보다 쌈 · 로켓배송 · 와우회원가(일반 13,900원) · 옵션 10g, 1개", "url": "https://link.coupang.com/a/jXwicenxiC", "img": "321", "imgUrl": "assets/products/321.jpg", "icon": "🐾"},
+        {"name": "바브키즈 주니어 아동용 주노 코듀로이 팬츠, 크림, 13호, 1개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "13,260원", "date": "1/1", "posted": "2027-01-01", "seq": 15, "discount": 52.5, "compare": "정상가 27,900원(로우차트 정가 기준) · 타몰 최저 19,900원(보리보리) 대비 33.4% 저렴 · 60일 평균 26,438원 대비 49.8% 저렴 · 로켓배송 · 와우회원가(일반 14,960원) · 옵션 크림/핑크/차콜 9·11·13호 동일가", "url": "https://link.coupang.com/a/jXqzwgBABh", "img": "320", "imgUrl": "assets/products/320.jpg", "icon": "👖"},
+        {"name": "에어메이드 더 문 스텐 가열식 가습기, 화이트, AMH-401M", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "339,150원", "date": "1/1", "posted": "2027-01-01", "seq": 14, "discount": 32.0, "compare": "정상가 499,000원(에어메이드 공식몰 소비자가 기준) · 로우차트 관측 역대최저 372,790원보다 쌈(조건A) · 타몰 최저 399,000원(오늘의집 무료배송) 대비 15.0% 저렴 · 로켓배송 · 와우회원가(일반 399,000원)", "url": "https://link.coupang.com/a/jXe9yy30vs", "img": "319", "imgUrl": "assets/products/319.jpg", "icon": "💨"},
+        {"name": "토니모리 세라마이드 모찌 로션, 1개, 300ml", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "10,900원", "date": "1/1", "posted": "2027-01-01", "seq": 13, "discount": 35.9, "compare": "정상가 17,000원(토니모리 공식몰 권장소비자가 기준) · 로우차트 관측 역대최저 11,900원보다 쌈(조건A) · 타몰 최저 11,090원(G마켓 무료배송) 대비 1.7% 저렴 · 로켓배송 · 와우회원가(일반 11,900원)", "url": "https://link.coupang.com/a/jXe6yVCtYi", "img": "318", "imgUrl": "assets/products/318.jpg", "icon": "🧴"},
+        {"name": "릴리바이레드 러브빔 치크밤 3.5g, 21 타로빔, 1개", "grade": "특가", "sirens": "🔥🔥🔥", "price": "8,070원", "date": "1/1", "posted": "2027-01-01", "seq": 12, "discount": 37.9, "compare": "정상가 13,000원(올리브영 정가 기준) · 타몰 최저 9,800원(올리브영) 대비 17.7% 저렴 · 60일 평균 11,794원 대비 31.6% 저렴 · 로켓배송 · 와우회원가(일반 9,500원) · 옵션 21 타로빔, 1개", "url": "https://link.coupang.com/a/jW97KGpXG0", "img": "317", "imgUrl": "assets/products/317.jpg", "icon": "💄"},
+        {"name": "랩신 냄새 제거 부스터 캡슐 세제 무향, 25개입, 2개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "16,450원", "date": "1/1", "posted": "2027-01-01", "seq": 11, "discount": 68.2, "compare": "정상가 51,800원(애경 공식 판매처 25,900원×2 기준) · 타몰 최저 17,480원(G마켓 등) 대비 5.9% 저렴 · 관측 최저 18,200원 하회 신규 최저 · 로켓프레시 · 와우회원가(일반 17,480원)", "url": "https://link.coupang.com/a/jW6QyFBUSi", "img": "316", "imgUrl": "assets/products/316.jpg", "icon": "🧺"},
         {"name": "퍼시캣 전연령용 고양이 레시피 건식사료, 닭+칠면조, 1kg, 1개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "10,530원", "date": "1/1", "posted": "2027-01-01", "seq": 10, "discount": 35.4, "compare": "정상가 16,300원 · 타몰 최저(16,300원) 대비 35.4% 저렴 · 로켓배송 · 와우회원가(일반 10,890원)", "url": "https://link.coupang.com/a/jW05Q495RA", "img": "315", "imgUrl": "assets/products/315.jpg", "icon": "🐱"},
         {"name": "아이리버 블랭크 사운드드럼 시즌2 블루투스 스피커, BTS-D1, 블랙", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "18,090원", "date": "1/1", "posted": "2027-01-01", "seq": 9, "discount": 50.8, "compare": "정상가 36,800원 · 타몰 최저(36,800원) 대비 50.8% 저렴 · 로켓배송 · 와우회원가(일반 19,900원)", "url": "https://link.coupang.com/a/jW02vZYkEu", "img": "314", "imgUrl": "assets/products/314.jpg", "icon": "🔊"},
         {"name": "환타 제로 오렌지 탄산음료, 190ml, 30개", "grade": "역대급", "sirens": "🚨🚨🚨🚨", "price": "11,280원", "date": "1/1", "posted": "2027-01-01", "seq": 8, "discount": 39.0, "compare": "정상가 18,500원 · 타몰 최저(15,040원) 대비 25.0% 저렴 · 60일 평균(14,544원) 대비 22.4% 저렴 · 로켓배송 · 골드박스 오늘만 · 와우회원가(일반 15,040원)", "url": "https://link.coupang.com/a/jWKslb9YK4", "img": "313", "imgUrl": "assets/products/313.jpg", "icon": "🥤"},
